@@ -1,0 +1,1 @@
+Two Bitcoin blocks once overwrote their own rewards. In November 2010, blocks 91,842 and 91,880 overwrote earlier coinbase transactions. That made another 100 bitcoin unspendable. The miner of block 501,726 in December 2017 claimed none of its 12.5 bitcoin subsidy. Did you know that already? Check the link on my channel page if you want to explore digital mining.

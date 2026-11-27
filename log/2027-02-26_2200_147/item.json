@@ -1,0 +1,41 @@
+{
+  "day": "friday",
+  "topic": "Two blocks overwrote coinbase transactions",
+  "hook": "Two Bitcoin blocks once overwrote their own rewards.",
+  "scenes": [
+    {
+      "text": "November 2010",
+      "narration": "In November 2010, blocks 91,842 and 91,880 overwrote earlier coinbase transactions."
+    },
+    {
+      "text": "What it cost",
+      "narration": "That made another 100 bitcoin unspendable."
+    },
+    {
+      "text": "Not the only case",
+      "narration": "The miner of block 501,726 in December 2017 claimed none of its 12.5 bitcoin subsidy."
+    }
+  ],
+  "cta": "Did you know that already? Check the link on my channel page if you want to explore digital mining.",
+  "title": "The 2010 Blocks That Erased 100 Bitcoin",
+  "description_body": "Some bitcoin has been lost to mining quirks, which is part of why the real supply is below the cap.",
+  "tags": [
+    "lost bitcoin",
+    "bitcoin history",
+    "coinbase"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "100 BTC GONE",
+    "line2": "2010 BLOCKS"
+  },
+  "sources": [
+    {
+      "title": "Learn Bitcoin: supply",
+      "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+    }
+  ]
+}
