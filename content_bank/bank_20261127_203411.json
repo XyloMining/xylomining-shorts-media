@@ -1,0 +1,129 @@
+[
+  {
+    "day": "sunday",
+    "topic": "Weekly recap fees mempool nodes",
+    "hook": "Three ideas about how a transaction reaches a block.",
+    "scenes": [
+      {
+        "text": "Mempool",
+        "narration": "Transactions wait in each node's own mempool until a miner includes them in a block."
+      },
+      {
+        "text": "Fee rate",
+        "narration": "Miners rank them by fee rate, because block space is scarce. Low-fee transactions can wait a long time."
+      },
+      {
+        "text": "Nodes",
+        "narration": "Then every full node independently validates the block using the same consensus rules."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Weekly Recap: Fees, Mempool and Nodes",
+    "description_body": "A transaction waits in the mempool, gets ranked by fee rate, and is finally validated by every full node.",
+    "tags": [
+      "bitcoin mining recap",
+      "mempool",
+      "bitcoin fees"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "RECAP",
+      "line2": "FEES, MEMPOOL, NODES"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: mempool",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/mempool"
+      },
+      {
+        "title": "Bitcoin developer guide: block chain",
+        "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+      }
+    ]
+  },
+  {
+    "day": "wednesday",
+    "topic": "First era issued half of all bitcoin",
+    "hook": "Half of all the bitcoin there will ever be came from the first era.",
+    "scenes": [
+      {
+        "text": "The first era",
+        "narration": "The first 210,000 block era issued 10,500,000 bitcoin."
+      },
+      {
+        "text": "About half",
+        "narration": "That is about half of the 21 million cap."
+      },
+      {
+        "text": "Then it halves",
+        "narration": "Since then the block subsidy has halved: 25, 12.5, 6.25, and 3.125 bitcoin after the April 2024 halving."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "The First Four Years Issued Half of All Bitcoin",
+    "description_body": "The first 210,000 blocks issued about half of the cap, and the subsidy has halved repeatedly since.",
+    "tags": [
+      "bitcoin halving",
+      "bitcoin supply",
+      "block reward"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "HALF ISSUED",
+      "line2": "FIRST ERA"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: supply",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+      }
+    ]
+  },
+  {
+    "day": "friday",
+    "topic": "Four halvings by block number and date",
+    "hook": "Bitcoin's reward has been cut in half four times so far.",
+    "scenes": [
+      {
+        "text": "Early cuts",
+        "narration": "Block 210,000 in November 2012, then block 420,000 in July 2016."
+      },
+      {
+        "text": "Recent cuts",
+        "narration": "Block 630,000 in May 2020, and block 840,000 in April 2024."
+      },
+      {
+        "text": "Where it stands",
+        "narration": "The subsidy went from 50 bitcoin to 3.125 bitcoin, and is expected to reach zero around 2140."
+      }
+    ],
+    "cta": "Did you know that already? Check the link in my description if you want to explore digital mining.",
+    "title": "Bitcoin's Halvings, by Block Number",
+    "description_body": "Four halvings so far, each at a fixed block number, with the subsidy now at 3.125 bitcoin.",
+    "tags": [
+      "bitcoin halving",
+      "halving dates",
+      "bitcoin history"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "4 HALVINGS",
+      "line2": "BLOCK BY BLOCK"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: supply",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+      }
+    ]
+  }
+]

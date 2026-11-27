@@ -1,0 +1,51 @@
+[
+  {
+    "day": "tuesday",
+    "topic": "Myth: pools remove mining risk",
+    "hook": "Myth: a mining pool takes the risk out of Bitcoin mining.",
+    "scenes": [
+      {
+        "text": "What pools do change",
+        "narration": "Pools share the block reward according to the work each miner contributed."
+      },
+      {
+        "text": "Smaller, steadier payments",
+        "narration": "Smaller miners get a smaller amount more regularly, instead of waiting a very long time for a block."
+      },
+      {
+        "text": "What pools do not change",
+        "narration": "Pools charge fees that come out of your earnings, and the reward still depends on costs and the price of bitcoin. Earnings stay uncertain."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Myth: Joining a Mining Pool Removes the Risk",
+    "description_body": "Pools reduce the variance of payouts. They do not remove risk or ensure earnings.",
+    "tags": [
+      "mining pool",
+      "bitcoin mining risk",
+      "pooled mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "STILL RISKY",
+      "line2": "POOLS EXPLAINED"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin Wiki: pooled mining",
+        "url": "https://en.bitcoin.it/wiki/Pooled_mining"
+      },
+      {
+        "title": "Bitcoin developer guide: mining (solo vs pool)",
+        "url": "https://developer.bitcoin.org/devguide/mining.html"
+      },
+      {
+        "title": "ViaBTC: mining pool fees",
+        "url": "https://www.viabtc.com/blog/Mining-what-are-mining-pool-fees-ppsppsfppspplns-fee-structures-487"
+      }
+    ]
+  }
+]

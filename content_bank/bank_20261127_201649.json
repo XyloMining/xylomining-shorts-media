@@ -1,0 +1,1083 @@
+[
+  {
+    "day": "monday",
+    "topic": "How Bitcoin blocks link together",
+    "hook": "Why can't anyone quietly rewrite old Bitcoin history?",
+    "scenes": [
+      {
+        "text": "Each block points back",
+        "narration": "Every block stores the hash of the previous block's header. That is what links blocks into a chain."
+      },
+      {
+        "text": "Nodes check for themselves",
+        "narration": "Each full node independently validates blocks using the same consensus rules, so nobody has to take a miner's word for it."
+      },
+      {
+        "text": "Only the header is hashed",
+        "narration": "And only the 80 byte header is hashed for proof of work. The merkle root inside it stands in for every transaction."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "How Bitcoin Blocks Link Into a Chain",
+    "description_body": "Every block carries the hash of the one before it, which is what turns separate blocks into a chain.",
+    "tags": [
+      "bitcoin blockchain",
+      "block hash",
+      "how blockchain works"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "CHAINED",
+      "line2": "HOW BLOCKS LINK"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin developer guide: block chain",
+        "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+      },
+      {
+        "title": "Bitcoin whitepaper",
+        "url": "https://bitcoin.org/bitcoin.pdf"
+      }
+    ]
+  },
+  {
+    "day": "monday",
+    "topic": "What a Bitcoin full node does",
+    "hook": "Miners get the headlines, but who checks their work?",
+    "scenes": [
+      {
+        "text": "Nodes check every block",
+        "narration": "Each full node validates blocks on its own, using the same consensus rules."
+      },
+      {
+        "text": "Valid and unspent only",
+        "narration": "A block is accepted only if all transactions in it are valid and not already spent."
+      },
+      {
+        "text": "Hard to make, easy to check",
+        "narration": "Finding a block takes huge effort. Checking its proof of work is cheap, so anyone can verify a miner's claim."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "What Does a Bitcoin Full Node Actually Do?",
+    "description_body": "Full nodes independently validate blocks, which keeps miners honest.",
+    "tags": [
+      "bitcoin node",
+      "full node",
+      "bitcoin validation"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "WHO CHECKS?",
+      "line2": "WHAT NODES DO"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin developer guide: block chain",
+        "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+      },
+      {
+        "title": "Bitcoin whitepaper",
+        "url": "https://bitcoin.org/bitcoin.pdf"
+      }
+    ]
+  },
+  {
+    "day": "monday",
+    "topic": "The coinbase transaction explained",
+    "hook": "Every Bitcoin block starts with a transaction that spends nothing.",
+    "scenes": [
+      {
+        "text": "The coinbase transaction",
+        "narration": "The first transaction in every block is special. It creates the new coins and collects the fees, and it spends no previous output."
+      },
+      {
+        "text": "Reward, then wait",
+        "narration": "Those coinbase outputs cannot be spent until they have 100 confirmations."
+      },
+      {
+        "text": "Claim less, destroy it",
+        "narration": "A miner may even claim less than the subsidy plus fees. Whatever is unclaimed is destroyed."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "The First Transaction in Every Bitcoin Block",
+    "description_body": "The coinbase transaction is where new bitcoin and fees enter a block.",
+    "tags": [
+      "coinbase transaction",
+      "bitcoin block reward",
+      "bitcoin mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "COINBASE",
+      "line2": "FIRST TRANSACTION"
+    },
+    "sources": [
+      {
+        "title": "Coinbase transaction glossary",
+        "url": "https://www.spark.money/glossary/coinbase-transaction"
+      },
+      {
+        "title": "Bitcoin whitepaper",
+        "url": "https://bitcoin.org/bitcoin.pdf"
+      }
+    ]
+  },
+  {
+    "day": "monday",
+    "topic": "Why the 80 byte header carries a merkle root",
+    "hook": "How does one tiny header vouch for thousands of transactions?",
+    "scenes": [
+      {
+        "text": "The header is tiny",
+        "narration": "The block header is a compact bundle of 80 bytes: version, previous hash, merkle root, timestamp, nBits and nonce."
+      },
+      {
+        "text": "The merkle root",
+        "narration": "The merkle root is a single hash that commits to every transaction in the block."
+      },
+      {
+        "text": "So miners hash just the header",
+        "narration": "That is why miners only hash the header, and why changing the nonce gives them a fresh attempt."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "One Hash That Covers Every Transaction",
+    "description_body": "The merkle root lets an 80 byte header represent every transaction in a block.",
+    "tags": [
+      "merkle root",
+      "block header",
+      "bitcoin mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "ONE HASH",
+      "line2": "COVERS EVERYTHING"
+    },
+    "sources": [
+      {
+        "title": "Blockstream glossary: block header",
+        "url": "https://help.blockstream.com/education/glossary/block-header"
+      },
+      {
+        "title": "Bitcoin developer guide: block chain",
+        "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+      }
+    ]
+  },
+  {
+    "day": "tuesday",
+    "topic": "Myth: low-fee transactions are invalid",
+    "hook": "Myth: if your fee is low, your Bitcoin transaction is rejected.",
+    "scenes": [
+      {
+        "text": "Valid, but waiting",
+        "narration": "A low-fee transaction is valid. It just sits in the mempool, and it can wait a long time."
+      },
+      {
+        "text": "Miners rank by fee rate",
+        "narration": "Miners rank transactions by fee rate, which is fee divided by size, because block space is scarce."
+      },
+      {
+        "text": "The honest catch",
+        "narration": "When a mempool fills up, the lowest fee-rate transactions are dropped."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Myth: A Low-Fee Bitcoin Transaction Is Invalid",
+    "description_body": "Low-fee transactions are valid, but miners prioritise higher fee rates when space is scarce.",
+    "tags": [
+      "bitcoin fees",
+      "mempool",
+      "bitcoin transaction"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "NOT INVALID",
+      "line2": "JUST SLOW"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: mempool",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/mempool"
+      }
+    ]
+  },
+  {
+    "day": "tuesday",
+    "topic": "Myth: mining hardware never wears out",
+    "hook": "Myth: a mining machine earns until it physically breaks.",
+    "scenes": [
+      {
+        "text": "Physical life",
+        "narration": "A rough planning figure for an ASIC's physical service life is three to five years. That is not a warranty."
+      },
+      {
+        "text": "Economic life",
+        "narration": "Its economic life can be much shorter if electricity costs rise, difficulty rises, hashprice falls or newer machines are more efficient."
+      },
+      {
+        "text": "Online but obsolete",
+        "narration": "A machine can be online and still be economically obsolete."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Myth: Mining Machines Last Forever",
+    "description_body": "Physical life and economic life are different things for a mining machine.",
+    "tags": [
+      "asic lifespan",
+      "mining hardware",
+      "bitcoin mining economics"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "NOT FOREVER",
+      "line2": "ASIC LIFESPAN"
+    },
+    "sources": [
+      {
+        "title": "ViaBTC: how long does an ASIC miner last",
+        "url": "https://www.viabtc.com/en/blog/Insights-how-long-does-an-asic-miner-last-physical-vs-economic-life-in-2026-647"
+      }
+    ]
+  },
+  {
+    "day": "tuesday",
+    "topic": "Myth: every node sees the same mempool",
+    "hook": "Myth: there is one single mempool that everyone shares.",
+    "scenes": [
+      {
+        "text": "Every node has its own",
+        "narration": "Every full node keeps its own mempool. It holds transactions that were broadcast but not yet included in a block."
+      },
+      {
+        "text": "Similar, not identical",
+        "narration": "The mempools are similar, but not identical."
+      },
+      {
+        "text": "Fee rate decides",
+        "narration": "Miners then rank what they see by fee rate, because blocks have roughly four million weight units of space."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Myth: There Is One Global Bitcoin Mempool",
+    "description_body": "There is no single global mempool, only each node's own view.",
+    "tags": [
+      "mempool",
+      "bitcoin node",
+      "bitcoin transactions"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "MEMPOOL MYTH",
+      "line2": "NO SINGLE POOL"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: mempool",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/mempool"
+      }
+    ]
+  },
+  {
+    "day": "wednesday",
+    "topic": "Hashprice in plain English",
+    "hook": "Miners use one number to judge what hashrate is worth.",
+    "scenes": [
+      {
+        "text": "Hashprice",
+        "narration": "Hashprice is the expected value of one petahash per second of hashrate, per day."
+      },
+      {
+        "text": "What moves it",
+        "narration": "In bitcoin it depends on the block subsidy, transaction fees and network difficulty."
+      },
+      {
+        "text": "In dollars too",
+        "narration": "In dollars it also depends on the price of bitcoin, so it moves around."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "What Is Hashprice? Simple Explanation",
+    "description_body": "Hashprice summarises what hashrate is expected to earn per day, and it changes constantly.",
+    "tags": [
+      "hashprice",
+      "bitcoin mining profitability",
+      "hashrate"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "HASHPRICE",
+      "line2": "WHAT IS IT?"
+    },
+    "sources": [
+      {
+        "title": "Luxor: hashprice",
+        "url": "https://docs.luxor.tech/hashrateindex/hashprice"
+      }
+    ]
+  },
+  {
+    "day": "wednesday",
+    "topic": "Efficiency beats raw power",
+    "hook": "Two miners, same hashrate. One quietly costs far more to run.",
+    "scenes": [
+      {
+        "text": "Hashrate is output",
+        "narration": "Hashrate counts hash attempts per second. One terahash per second is a trillion hashes."
+      },
+      {
+        "text": "Efficiency is cost",
+        "narration": "Efficiency is measured in watts per terahash. Lower is more efficient."
+      },
+      {
+        "text": "Electricity decides",
+        "narration": "Electricity is typically a miner's largest ongoing cost, so efficiency and power price decide whether mining pays."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Why Efficiency Matters More Than Raw Power",
+    "description_body": "Compare watts per terahash, not just hashrate.",
+    "tags": [
+      "mining efficiency",
+      "W/TH",
+      "bitcoin mining electricity"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "EFFICIENCY",
+      "line2": "BEATS RAW POWER"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin developer guide: mining",
+        "url": "https://bitcoin.org/en/developer-guide#mining"
+      }
+    ]
+  },
+  {
+    "day": "wednesday",
+    "topic": "Coinbase rewards wait 100 blocks",
+    "hook": "A miner finds a block, but can't spend the reward yet.",
+    "scenes": [
+      {
+        "text": "The reward lands in a coinbase output",
+        "narration": "The reward goes to the block's first transaction, the coinbase transaction."
+      },
+      {
+        "text": "A 100 block wait",
+        "narration": "Coinbase outputs cannot be spent until they have 100 confirmations."
+      },
+      {
+        "text": "Then it is normal bitcoin",
+        "narration": "After that wait, the reward is spendable like any other output."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Why Mined Bitcoin Can't Be Spent Right Away",
+    "description_body": "Coinbase rewards need 100 confirmations before they can be spent.",
+    "tags": [
+      "coinbase maturity",
+      "bitcoin block reward",
+      "bitcoin mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "100 BLOCKS",
+      "line2": "REWARD WAITS"
+    },
+    "sources": [
+      {
+        "title": "Coinbase transaction glossary",
+        "url": "https://www.spark.money/glossary/coinbase-transaction"
+      }
+    ]
+  },
+  {
+    "day": "wednesday",
+    "topic": "How the difficulty target relates to hashing",
+    "hook": "Bitcoin's difficulty is really a number your hash must beat.",
+    "scenes": [
+      {
+        "text": "The target",
+        "narration": "The target is a 256 bit number shared by all Bitcoin clients. A block's hash must be lower than or equal to it."
+      },
+      {
+        "text": "Lower is harder",
+        "narration": "The lower the target, the harder it is to generate a block."
+      },
+      {
+        "text": "Retargeting",
+        "narration": "Every 2016 blocks, clients adjust it, and one retarget never changes the target by more than a factor of four."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "The Lower the Target, the Harder the Block",
+    "description_body": "Difficulty is a target your block hash must come in under.",
+    "tags": [
+      "bitcoin target",
+      "difficulty adjustment",
+      "proof of work"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "THE TARGET",
+      "line2": "LOWER = HARDER"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin Wiki: target",
+        "url": "https://en.bitcoin.it/wiki/Target"
+      },
+      {
+        "title": "Bitcoin developer guide: block chain",
+        "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+      }
+    ]
+  },
+  {
+    "day": "thursday",
+    "topic": "GoMining maintenance discounts",
+    "hook": "GoMining says some users pay less maintenance than others.",
+    "scenes": [
+      {
+        "text": "Paying with GOMINING",
+        "narration": "GoMining's docs say paying maintenance with GOMINING tokens can give a discount of up to twenty percent."
+      },
+      {
+        "text": "VIP and streaks",
+        "narration": "VIP status gives a discount that grows with level, and a daily service button streak adds a small one."
+      },
+      {
+        "text": "Terms can change",
+        "narration": "Those terms can change, so check the official docs before you rely on any of it."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "How GoMining Maintenance Discounts Work",
+    "description_body": "Discounts reduce maintenance, but terms change and nothing here is a promise of results.",
+    "tags": [
+      "GoMining discounts",
+      "GOMINING token",
+      "maintenance fee"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "DISCOUNTS",
+      "line2": "WHAT GOMINING SAYS"
+    },
+    "sources": [
+      {
+        "title": "GoMining docs: maintenance fees and discounts",
+        "url": "https://docs.gomining.com/en/product/miners/maintenance-fees-and-discounts"
+      }
+    ]
+  },
+  {
+    "day": "thursday",
+    "topic": "Power vs efficiency upgrades",
+    "hook": "Two upgrade buttons, and they do different jobs.",
+    "scenes": [
+      {
+        "text": "Two upgrades",
+        "narration": "GoMining's docs say you can upgrade a miner's computing power in terahash, and its energy efficiency in watts per terahash."
+      },
+      {
+        "text": "Why both matter",
+        "narration": "Daily bitcoin rewards are proportional to a miner's power and efficiency, per the docs."
+      },
+      {
+        "text": "Costs still apply",
+        "narration": "Upgrading does not remove maintenance, and net rewards still vary with price and difficulty."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Digital Miner Upgrades: Power or Efficiency?",
+    "description_body": "Power and efficiency are separate levers on a digital miner, and results still vary.",
+    "tags": [
+      "GoMining upgrade",
+      "TH/s",
+      "W/TH"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "TWO LEVERS",
+      "line2": "POWER VS EFFICIENCY"
+    },
+    "sources": [
+      {
+        "title": "GoMining docs: miners",
+        "url": "https://docs.gomining.com/en/product/miners"
+      },
+      {
+        "title": "GoMining docs: maintenance fees and discounts",
+        "url": "https://docs.gomining.com/en/product/miners/maintenance-fees-and-discounts"
+      }
+    ]
+  },
+  {
+    "day": "thursday",
+    "topic": "What a digital miner token represents",
+    "hook": "A digital miner is a token, not a machine in your house.",
+    "scenes": [
+      {
+        "text": "A share of hashrate",
+        "narration": "GoMining sells digital miners: NFTs that represent a share of hashrate hosted in its data centres."
+      },
+      {
+        "text": "Measured two ways",
+        "narration": "Each one has a hashrate in terahash and an efficiency in watts per terahash."
+      },
+      {
+        "text": "What you do not hold",
+        "narration": "Digital miners are not redeemable for bitcoin. Owners earn rewards, but do not hold the underlying hardware."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "What Is a Digital Miner NFT, Really?",
+    "description_body": "A digital miner is a token representing hosted hashrate, not hardware you can take home.",
+    "tags": [
+      "digital miner",
+      "GoMining NFT",
+      "cloud mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "A TOKEN",
+      "line2": "NOT A MACHINE"
+    },
+    "sources": [
+      {
+        "title": "Forklog: what is a digital miner",
+        "url": "https://forklog.com/en/what-is-a-digital-miner-and-how-can-you-mine-bitcoin-with-nfts/"
+      }
+    ]
+  },
+  {
+    "day": "friday",
+    "topic": "Bitcoin's real supply cap",
+    "hook": "Bitcoin's famous 21 million cap isn't quite exact.",
+    "scenes": [
+      {
+        "text": "Rounding down",
+        "narration": "The subsidy rounds down at satoshi precision."
+      },
+      {
+        "text": "The real ceiling",
+        "narration": "So the real ceiling is 20,999,999.9769 bitcoin, slightly under 21 million."
+      },
+      {
+        "text": "When it ends",
+        "narration": "The subsidy is expected to reach zero around the year 2140."
+      }
+    ],
+    "cta": "Did you know that already? Check the link in my description if you want to explore digital mining.",
+    "title": "Bitcoin's Real Cap Is Slightly Under 21 Million",
+    "description_body": "Because of rounding at satoshi precision, the true cap is a hair below 21 million.",
+    "tags": [
+      "bitcoin supply",
+      "21 million",
+      "satoshi"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "NOT QUITE",
+      "line2": "21 MILLION"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: supply",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+      }
+    ]
+  },
+  {
+    "day": "friday",
+    "topic": "Bitaxe solo odds",
+    "hook": "A desk miner finds a block roughly once every 17,000 years.",
+    "scenes": [
+      {
+        "text": "A tiny ASIC",
+        "narration": "A Bitaxe is an open source Bitcoin ASIC miner: one chip on a small board that runs quietly on a desk."
+      },
+      {
+        "text": "The odds",
+        "narration": "One source says a single Gamma class device would take roughly 17,000 years on average to find a block solo."
+      },
+      {
+        "text": "The honest part",
+        "narration": "It also says expected earnings are effectively zero, and a Bitaxe should not be bought as an income device."
+      }
+    ],
+    "cta": "Did you know that already? Check the link in my description if you want to explore digital mining.",
+    "title": "A Bitaxe Would Take About 17,000 Years to Find a Block",
+    "description_body": "A Bitaxe is a fun learning tool, not an income device.",
+    "tags": [
+      "bitaxe",
+      "solo mining",
+      "bitcoin lottery mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "17,000 YEARS",
+      "line2": "BITAXE SOLO ODDS"
+    },
+    "sources": [
+      {
+        "title": "TFTC: Bitaxe explained",
+        "url": "https://www.tftc.io/bitaxe-explained"
+      }
+    ]
+  },
+  {
+    "day": "friday",
+    "topic": "Two blocks overwrote coinbase transactions",
+    "hook": "Two Bitcoin blocks once overwrote their own rewards.",
+    "scenes": [
+      {
+        "text": "November 2010",
+        "narration": "In November 2010, blocks 91,842 and 91,880 overwrote earlier coinbase transactions."
+      },
+      {
+        "text": "What it cost",
+        "narration": "That made another 100 bitcoin unspendable."
+      },
+      {
+        "text": "Not the only case",
+        "narration": "The miner of block 501,726 in December 2017 claimed none of its 12.5 bitcoin subsidy."
+      }
+    ],
+    "cta": "Did you know that already? Check the link in my description if you want to explore digital mining.",
+    "title": "The 2010 Blocks That Erased 100 Bitcoin",
+    "description_body": "Some bitcoin has been lost to mining quirks, which is part of why the real supply is below the cap.",
+    "tags": [
+      "lost bitcoin",
+      "bitcoin history",
+      "coinbase"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "100 BTC GONE",
+      "line2": "2010 BLOCKS"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: supply",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+      }
+    ]
+  },
+  {
+    "day": "friday",
+    "topic": "Genesis block headline",
+    "hook": "Bitcoin's first block has a newspaper headline inside it.",
+    "scenes": [
+      {
+        "text": "3 January 2009",
+        "narration": "The genesis block is dated the third of January 2009."
+      },
+      {
+        "text": "The text",
+        "narration": "Its coinbase carries the text: The Times 03 slash Jan slash 2009, Chancellor on brink of second bailout for banks."
+      },
+      {
+        "text": "The unspendable reward",
+        "narration": "Its 50 bitcoin reward is unspendable."
+      }
+    ],
+    "cta": "Did you know that already? Check the link in my description if you want to explore digital mining.",
+    "title": "The Headline Hidden in Bitcoin's First Block",
+    "description_body": "Bitcoin's first block carried a headline and a reward nobody can spend.",
+    "tags": [
+      "genesis block",
+      "bitcoin history",
+      "satoshi nakamoto"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "FIRST BLOCK",
+      "line2": "HIDDEN HEADLINE"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin Wiki: genesis block",
+        "url": "https://en.bitcoin.it/wiki/Genesis_block"
+      },
+      {
+        "title": "Learn Bitcoin: supply",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+      }
+    ]
+  },
+  {
+    "day": "saturday",
+    "topic": "How to check pool fee terms",
+    "hook": "Pool fees come straight out of your earnings.",
+    "scenes": [
+      {
+        "text": "Fees are real",
+        "narration": "Pools charge fees to cover infrastructure and operational risk. They come out of miners' earnings."
+      },
+      {
+        "text": "Rates differ",
+        "narration": "Rates differ by pool and by payout method, such as PPS, where the pool pays a flat amount per share."
+      },
+      {
+        "text": "Check current terms",
+        "narration": "So read your pool's current terms before you point any hashrate at it."
+      }
+    ],
+    "cta": "What would you add to this list? Link in my description if you want to explore digital mining.",
+    "title": "How to Check a Mining Pool's Fees",
+    "description_body": "Check the payout method and the fee before choosing a pool.",
+    "tags": [
+      "mining pool fees",
+      "PPS",
+      "pooled mining"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "POOL FEES",
+      "line2": "CHECK THE TERMS"
+    },
+    "sources": [
+      {
+        "title": "ViaBTC: mining pool fees",
+        "url": "https://www.viabtc.com/blog/Mining-what-are-mining-pool-fees-ppsppsfppspplns-fee-structures-487"
+      },
+      {
+        "title": "Bitcoin Wiki: pooled mining",
+        "url": "https://en.bitcoin.it/wiki/Pooled_mining"
+      }
+    ]
+  },
+  {
+    "day": "saturday",
+    "topic": "Beginner guide: what is a hardware wallet",
+    "hook": "Where your bitcoin keys live matters more than where you buy.",
+    "scenes": [
+      {
+        "text": "A dedicated device",
+        "narration": "A hardware wallet is a small device that stores your private keys and signs transactions."
+      },
+      {
+        "text": "Keys never leave",
+        "narration": "The keys are generated inside it and never leave it."
+      },
+      {
+        "text": "The seed phrase",
+        "narration": "Its seed phrase is still the master backup. Anyone who gets that phrase does not need the device."
+      }
+    ],
+    "cta": "What would you add to this list? Link in my description if you want to explore digital mining.",
+    "title": "What Is a Hardware Wallet? Beginner Guide",
+    "description_body": "A hardware wallet keeps keys offline, but the seed phrase still needs protecting.",
+    "tags": [
+      "hardware wallet",
+      "bitcoin security",
+      "seed phrase"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "HARDWARE WALLET",
+      "line2": "BEGINNER GUIDE"
+    },
+    "sources": [
+      {
+        "title": "Learn Bitcoin: hardware wallet",
+        "url": "https://www.learnbitcoin.com/glossary/hardware-wallet"
+      }
+    ]
+  },
+  {
+    "day": "saturday",
+    "topic": "How to compare two miner specs",
+    "hook": "Two spec sheets, one fair way to compare them.",
+    "scenes": [
+      {
+        "text": "Hashrate",
+        "narration": "Start with hashrate. One terahash per second means one trillion hash attempts every second."
+      },
+      {
+        "text": "Efficiency",
+        "narration": "Then check efficiency in watts per terahash. Lower is more efficient."
+      },
+      {
+        "text": "Running cost",
+        "narration": "Electricity is typically the largest ongoing cost, so efficiency and your power price decide whether mining pays."
+      }
+    ],
+    "cta": "What would you add to this list? Link in my description if you want to explore digital mining.",
+    "title": "How to Compare Two Mining Machines Fairly",
+    "description_body": "Compare hashrate, efficiency and running cost, in that order.",
+    "tags": [
+      "mining spec",
+      "W/TH",
+      "hashrate"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "COMPARE",
+      "line2": "TWO MINERS"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin developer guide: mining",
+        "url": "https://bitcoin.org/en/developer-guide#mining"
+      }
+    ]
+  },
+  {
+    "day": "sunday",
+    "topic": "Weekly recap pools solo variance",
+    "hook": "Three ideas about luck in mining, in thirty seconds.",
+    "scenes": [
+      {
+        "text": "Solo",
+        "narration": "Solo miners keep the whole reward and fees, but with higher variance."
+      },
+      {
+        "text": "Pools",
+        "narration": "Pool miners get smaller, more frequent payments with lower variance."
+      },
+      {
+        "text": "Your odds",
+        "narration": "Your chance per block is your share of the total network hashrate."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Weekly Recap: Solo, Pools and Variance",
+    "description_body": "Solo is high variance, pools are lower variance, and odds follow your share of the network.",
+    "tags": [
+      "bitcoin mining recap",
+      "solo mining",
+      "mining pools"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "RECAP",
+      "line2": "LUCK AND VARIANCE"
+    },
+    "sources": [
+      {
+        "title": "Bitcoin developer guide: mining (solo vs pool)",
+        "url": "https://developer.bitcoin.org/devguide/mining.html"
+      },
+      {
+        "title": "Bitcoin developer guide: mining",
+        "url": "https://bitcoin.org/en/developer-guide#mining"
+      }
+    ]
+  },
+  {
+    "day": "sunday",
+    "topic": "Weekly recap scams fees lifespan",
+    "hook": "Three things worth checking before you commit to any mining setup.",
+    "scenes": [
+      {
+        "text": "Warning signs",
+        "narration": "Promised returns and pressure to act fast are classic warning signs."
+      },
+      {
+        "text": "Fees",
+        "narration": "Pool fees come out of your earnings, so read the terms."
+      },
+      {
+        "text": "Lifespan",
+        "narration": "A machine's economic life can be much shorter than its physical life."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Weekly Recap: Warning Signs, Fees and Lifespan",
+    "description_body": "Check the warning signs, the fees and the lifespan before committing.",
+    "tags": [
+      "bitcoin mining recap",
+      "mining checklist",
+      "mining risks"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "RECAP",
+      "line2": "SCAMS, FEES, LIFESPAN"
+    },
+    "sources": [
+      {
+        "title": "SEC investor alert: fraudulent crypto websites",
+        "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-watch-out-fraudulent-digital-asset-and-crypto-trading-websites"
+      },
+      {
+        "title": "ViaBTC: mining pool fees",
+        "url": "https://www.viabtc.com/blog/Mining-what-are-mining-pool-fees-ppsppsfppspplns-fee-structures-487"
+      },
+      {
+        "title": "ViaBTC: how long does an ASIC miner last",
+        "url": "https://www.viabtc.com/en/blog/Insights-how-long-does-an-asic-miner-last-physical-vs-economic-life-in-2026-647"
+      }
+    ]
+  },
+  {
+    "day": "sunday",
+    "topic": "Weekly recap rewards maintenance net",
+    "hook": "Three words explain what a digital miner really pays out.",
+    "scenes": [
+      {
+        "text": "Reward",
+        "narration": "A digital miner is credited a daily bitcoin reward."
+      },
+      {
+        "text": "Maintenance",
+        "narration": "Maintenance covers electricity and service costs, and is deducted from the reward."
+      },
+      {
+        "text": "Net",
+        "narration": "What is left is the net reward, and it varies with price, difficulty and hashrate."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Weekly Recap: Rewards, Maintenance and Net",
+    "description_body": "Reward minus maintenance equals net, and net can be low or negative.",
+    "tags": [
+      "GoMining recap",
+      "net reward",
+      "digital miner"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "RECAP",
+      "line2": "REWARD, FEES, NET"
+    },
+    "sources": [
+      {
+        "title": "GoMining docs: maintenance fees and discounts",
+        "url": "https://docs.gomining.com/en/product/miners/maintenance-fees-and-discounts"
+      },
+      {
+        "title": "Forklog: what is a digital miner",
+        "url": "https://forklog.com/en/what-is-a-digital-miner-and-how-can-you-mine-bitcoin-with-nfts/"
+      }
+    ]
+  },
+  {
+    "day": "sunday",
+    "topic": "Weekly recap block anatomy supply",
+    "hook": "Four numbers from this month's Shorts worth remembering.",
+    "scenes": [
+      {
+        "text": "Eighty",
+        "narration": "The block header is eighty bytes."
+      },
+      {
+        "text": "Two thousand sixteen",
+        "narration": "Difficulty retargets every 2016 blocks, about two weeks."
+      },
+      {
+        "text": "Twenty one million",
+        "narration": "Supply is capped at 21 million, with the real ceiling a hair below it."
+      }
+    ],
+    "cta": "Which part surprised you? The link to explore digital mining is in my description.",
+    "title": "Weekly Recap: Headers, Targets and Supply",
+    "description_body": "80 bytes, 2016 blocks and 21 million: the numbers behind how mining works.",
+    "tags": [
+      "bitcoin mining recap",
+      "bitcoin basics",
+      "difficulty"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Crypto"
+    ],
+    "thumbnail": {
+      "line1": "RECAP",
+      "line2": "80 • 2016 • 21M"
+    },
+    "sources": [
+      {
+        "title": "Blockstream glossary: block header",
+        "url": "https://help.blockstream.com/education/glossary/block-header"
+      },
+      {
+        "title": "Bitcoin Wiki: target",
+        "url": "https://en.bitcoin.it/wiki/Target"
+      },
+      {
+        "title": "Learn Bitcoin: supply",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+      }
+    ]
+  }
+]
