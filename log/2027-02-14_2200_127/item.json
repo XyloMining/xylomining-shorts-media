@@ -1,0 +1,45 @@
+{
+  "day": "sunday",
+  "topic": "Weekly recap pools solo variance",
+  "hook": "Three ideas about luck in mining, in thirty seconds.",
+  "scenes": [
+    {
+      "text": "Solo",
+      "narration": "Solo miners keep the whole reward and fees, but with higher variance."
+    },
+    {
+      "text": "Pools",
+      "narration": "Pool miners get smaller, more frequent payments with lower variance."
+    },
+    {
+      "text": "Your odds",
+      "narration": "Your chance per block is your share of the total network hashrate."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Weekly Recap: Solo, Pools and Variance",
+  "description_body": "Solo is high variance, pools are lower variance, and odds follow your share of the network.",
+  "tags": [
+    "bitcoin mining recap",
+    "solo mining",
+    "mining pools"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "RECAP",
+    "line2": "LUCK AND VARIANCE"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin developer guide: mining (solo vs pool)",
+      "url": "https://developer.bitcoin.org/devguide/mining.html"
+    },
+    {
+      "title": "Bitcoin developer guide: mining",
+      "url": "https://bitcoin.org/en/developer-guide#mining"
+    }
+  ]
+}

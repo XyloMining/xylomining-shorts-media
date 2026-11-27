@@ -1,0 +1,20 @@
+{
+  "title": "Weekly Recap: Solo, Pools and Variance",
+  "description": "Solo is high variance, pools are lower variance, and odds follow your share of the network.\n\nJoin GoMining: https://xylomining.github.io/referrals/gomining\n\nThis is a referral link, and I may receive a benefit if you sign up. Digital mining involves costs and risks, and returns are not guaranteed. This is not financial advice.\n\nSources:\n- Bitcoin developer guide: mining (solo vs pool): https://developer.bitcoin.org/devguide/mining.html\n- Bitcoin developer guide: mining: https://bitcoin.org/en/developer-guide#mining\n\n#Bitcoin #BitcoinMining #Shorts #Crypto",
+  "tags": [
+    "bitcoin mining recap",
+    "solo mining",
+    "mining pools"
+  ],
+  "sources": [
+    {
+      "title": "Bitcoin developer guide: mining (solo vs pool)",
+      "url": "https://developer.bitcoin.org/devguide/mining.html"
+    },
+    {
+      "title": "Bitcoin developer guide: mining",
+      "url": "https://bitcoin.org/en/developer-guide#mining"
+    }
+  ],
+  "publish_local": "2027-02-14T22:00:00+11:00"
+}

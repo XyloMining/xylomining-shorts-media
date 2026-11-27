@@ -1,0 +1,41 @@
+{
+  "day": "wednesday",
+  "topic": "Efficiency beats raw power",
+  "hook": "Two miners, same hashrate. One quietly costs far more to run.",
+  "scenes": [
+    {
+      "text": "Hashrate is output",
+      "narration": "Hashrate counts hash attempts per second. One terahash per second is a trillion hashes."
+    },
+    {
+      "text": "Efficiency is cost",
+      "narration": "Efficiency is measured in watts per terahash. Lower is more efficient."
+    },
+    {
+      "text": "Electricity decides",
+      "narration": "Electricity is typically a miner's largest ongoing cost, so efficiency and power price decide whether mining pays."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Why Efficiency Matters More Than Raw Power",
+  "description_body": "Compare watts per terahash, not just hashrate.",
+  "tags": [
+    "mining efficiency",
+    "W/TH",
+    "bitcoin mining electricity"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "EFFICIENCY",
+    "line2": "BEATS RAW POWER"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin developer guide: mining",
+      "url": "https://bitcoin.org/en/developer-guide#mining"
+    }
+  ]
+}

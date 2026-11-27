@@ -1,0 +1,1 @@
+Bitcoin's famous 21 million cap isn't quite exact. The subsidy rounds down at satoshi precision. So the real ceiling is 20,999,999.9769 bitcoin, slightly under 21 million. The subsidy is expected to reach zero around the year 2140. Did you know that already? Check the link on my channel page if you want to explore digital mining.

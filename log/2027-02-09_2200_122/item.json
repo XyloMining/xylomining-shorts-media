@@ -1,0 +1,41 @@
+{
+  "day": "tuesday",
+  "topic": "Myth: mining hardware never wears out",
+  "hook": "Myth: a mining machine earns until it physically breaks.",
+  "scenes": [
+    {
+      "text": "Physical life",
+      "narration": "A rough planning figure for an ASIC's physical service life is three to five years. That is not a warranty."
+    },
+    {
+      "text": "Economic life",
+      "narration": "Its economic life can be much shorter if electricity costs rise, difficulty rises, hashprice falls or newer machines are more efficient."
+    },
+    {
+      "text": "Online but obsolete",
+      "narration": "A machine can be online and still be economically obsolete."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Myth: Mining Machines Last Forever",
+  "description_body": "Physical life and economic life are different things for a mining machine.",
+  "tags": [
+    "asic lifespan",
+    "mining hardware",
+    "bitcoin mining economics"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "NOT FOREVER",
+    "line2": "ASIC LIFESPAN"
+  },
+  "sources": [
+    {
+      "title": "ViaBTC: how long does an ASIC miner last",
+      "url": "https://www.viabtc.com/en/blog/Insights-how-long-does-an-asic-miner-last-physical-vs-economic-life-in-2026-647"
+    }
+  ]
+}

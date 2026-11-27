@@ -1,0 +1,41 @@
+{
+  "day": "friday",
+  "topic": "Bitcoin's real supply cap",
+  "hook": "Bitcoin's famous 21 million cap isn't quite exact.",
+  "scenes": [
+    {
+      "text": "Rounding down",
+      "narration": "The subsidy rounds down at satoshi precision."
+    },
+    {
+      "text": "The real ceiling",
+      "narration": "So the real ceiling is 20,999,999.9769 bitcoin, slightly under 21 million."
+    },
+    {
+      "text": "When it ends",
+      "narration": "The subsidy is expected to reach zero around the year 2140."
+    }
+  ],
+  "cta": "Did you know that already? Check the link on my channel page if you want to explore digital mining.",
+  "title": "Bitcoin's Real Cap Is Slightly Under 21 Million",
+  "description_body": "Because of rounding at satoshi precision, the true cap is a hair below 21 million.",
+  "tags": [
+    "bitcoin supply",
+    "21 million",
+    "satoshi"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "NOT QUITE",
+    "line2": "21 MILLION"
+  },
+  "sources": [
+    {
+      "title": "Learn Bitcoin: supply",
+      "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+    }
+  ]
+}

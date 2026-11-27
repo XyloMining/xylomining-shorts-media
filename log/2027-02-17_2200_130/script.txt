@@ -1,0 +1,1 @@
+Miners use one number to judge what hashrate is worth. Hashprice is the expected value of one petahash per second of hashrate, per day. In bitcoin it depends on the block subsidy, transaction fees and network difficulty. In dollars it also depends on the price of bitcoin, so it moves around. Which part surprised you? The link to explore digital mining is on my channel page.

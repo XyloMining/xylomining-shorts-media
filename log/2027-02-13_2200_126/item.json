@@ -1,0 +1,41 @@
+{
+  "day": "saturday",
+  "topic": "Beginner guide: what is a hardware wallet",
+  "hook": "Where your bitcoin keys live matters more than where you buy.",
+  "scenes": [
+    {
+      "text": "A dedicated device",
+      "narration": "A hardware wallet is a small device that stores your private keys and signs transactions."
+    },
+    {
+      "text": "Keys never leave",
+      "narration": "The keys are generated inside it and never leave it."
+    },
+    {
+      "text": "The seed phrase",
+      "narration": "Its seed phrase is still the master backup. Anyone who gets that phrase does not need the device."
+    }
+  ],
+  "cta": "What would you add to this list? Link on my channel page if you want to explore digital mining.",
+  "title": "What Is a Hardware Wallet? Beginner Guide",
+  "description_body": "A hardware wallet keeps keys offline, but the seed phrase still needs protecting.",
+  "tags": [
+    "hardware wallet",
+    "bitcoin security",
+    "seed phrase"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "HARDWARE WALLET",
+    "line2": "BEGINNER GUIDE"
+  },
+  "sources": [
+    {
+      "title": "Learn Bitcoin: hardware wallet",
+      "url": "https://www.learnbitcoin.com/glossary/hardware-wallet"
+    }
+  ]
+}

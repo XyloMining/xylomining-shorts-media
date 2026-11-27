@@ -1,0 +1,24 @@
+{
+  "title": "Myth: Joining a Mining Pool Removes the Risk",
+  "description": "Pools reduce the variance of payouts. They do not remove risk or ensure earnings.\n\nJoin GoMining: https://xylomining.github.io/referrals/gomining\n\nThis is a referral link, and I may receive a benefit if you sign up. Digital mining involves costs and risks, and returns are not guaranteed. This is not financial advice.\n\nSources:\n- Bitcoin Wiki: pooled mining: https://en.bitcoin.it/wiki/Pooled_mining\n- Bitcoin developer guide: mining (solo vs pool): https://developer.bitcoin.org/devguide/mining.html\n- ViaBTC: mining pool fees: https://www.viabtc.com/blog/Mining-what-are-mining-pool-fees-ppsppsfppspplns-fee-structures-487\n\n#Bitcoin #BitcoinMining #Shorts #Crypto",
+  "tags": [
+    "mining pool",
+    "bitcoin mining risk",
+    "pooled mining"
+  ],
+  "sources": [
+    {
+      "title": "Bitcoin Wiki: pooled mining",
+      "url": "https://en.bitcoin.it/wiki/Pooled_mining"
+    },
+    {
+      "title": "Bitcoin developer guide: mining (solo vs pool)",
+      "url": "https://developer.bitcoin.org/devguide/mining.html"
+    },
+    {
+      "title": "ViaBTC: mining pool fees",
+      "url": "https://www.viabtc.com/blog/Mining-what-are-mining-pool-fees-ppsppsfppspplns-fee-structures-487"
+    }
+  ],
+  "publish_local": "2027-02-23T22:00:00+11:00"
+}

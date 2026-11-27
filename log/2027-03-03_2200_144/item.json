@@ -1,0 +1,45 @@
+{
+  "day": "friday",
+  "topic": "Genesis block headline",
+  "hook": "Bitcoin's first block has a newspaper headline inside it.",
+  "scenes": [
+    {
+      "text": "3 January 2009",
+      "narration": "The genesis block is dated the third of January 2009."
+    },
+    {
+      "text": "The text",
+      "narration": "Its coinbase carries the text: The Times 03 slash Jan slash 2009, Chancellor on brink of second bailout for banks."
+    },
+    {
+      "text": "The unspendable reward",
+      "narration": "Its 50 bitcoin reward is unspendable."
+    }
+  ],
+  "cta": "Did you know that already? Check the link on my channel page if you want to explore digital mining.",
+  "title": "The Headline Hidden in Bitcoin's First Block",
+  "description_body": "Bitcoin's first block carried a headline and a reward nobody can spend.",
+  "tags": [
+    "genesis block",
+    "bitcoin history",
+    "satoshi nakamoto"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "FIRST BLOCK",
+    "line2": "HIDDEN HEADLINE"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin Wiki: genesis block",
+      "url": "https://en.bitcoin.it/wiki/Genesis_block"
+    },
+    {
+      "title": "Learn Bitcoin: supply",
+      "url": "https://www.learnbitcoin.com/rabbit-hole/supply"
+    }
+  ]
+}

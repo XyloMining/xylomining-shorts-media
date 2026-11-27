@@ -1,0 +1,45 @@
+{
+  "day": "sunday",
+  "topic": "Weekly recap rewards maintenance net",
+  "hook": "Three words explain what a digital miner really pays out.",
+  "scenes": [
+    {
+      "text": "Reward",
+      "narration": "A digital miner is credited a daily bitcoin reward."
+    },
+    {
+      "text": "Maintenance",
+      "narration": "Maintenance covers electricity and service costs, and is deducted from the reward."
+    },
+    {
+      "text": "Net",
+      "narration": "What is left is the net reward, and it varies with price, difficulty and hashrate."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Weekly Recap: Rewards, Maintenance and Net",
+  "description_body": "Reward minus maintenance equals net, and net can be low or negative.",
+  "tags": [
+    "GoMining recap",
+    "net reward",
+    "digital miner"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "RECAP",
+    "line2": "REWARD, FEES, NET"
+  },
+  "sources": [
+    {
+      "title": "GoMining docs: maintenance fees and discounts",
+      "url": "https://docs.gomining.com/en/product/miners/maintenance-fees-and-discounts"
+    },
+    {
+      "title": "Forklog: what is a digital miner",
+      "url": "https://forklog.com/en/what-is-a-digital-miner-and-how-can-you-mine-bitcoin-with-nfts/"
+    }
+  ]
+}

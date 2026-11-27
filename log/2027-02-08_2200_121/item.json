@@ -1,0 +1,45 @@
+{
+  "day": "monday",
+  "topic": "How Bitcoin blocks link together",
+  "hook": "Why can't anyone quietly rewrite old Bitcoin history?",
+  "scenes": [
+    {
+      "text": "Each block points back",
+      "narration": "Every block stores the hash of the previous block's header. That is what links blocks into a chain."
+    },
+    {
+      "text": "Nodes check for themselves",
+      "narration": "Each full node independently validates blocks using the same consensus rules, so nobody has to take a miner's word for it."
+    },
+    {
+      "text": "Only the header is hashed",
+      "narration": "And only the 80 byte header is hashed for proof of work. The merkle root inside it stands in for every transaction."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "How Bitcoin Blocks Link Into a Chain",
+  "description_body": "Every block carries the hash of the one before it, which is what turns separate blocks into a chain.",
+  "tags": [
+    "bitcoin blockchain",
+    "block hash",
+    "how blockchain works"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "CHAINED",
+    "line2": "HOW BLOCKS LINK"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin developer guide: block chain",
+      "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+    },
+    {
+      "title": "Bitcoin whitepaper",
+      "url": "https://bitcoin.org/bitcoin.pdf"
+    }
+  ]
+}

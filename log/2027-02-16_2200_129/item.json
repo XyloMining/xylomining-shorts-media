@@ -1,0 +1,41 @@
+{
+  "day": "tuesday",
+  "topic": "Myth: every node sees the same mempool",
+  "hook": "Myth: there is one single mempool that everyone shares.",
+  "scenes": [
+    {
+      "text": "Every node has its own",
+      "narration": "Every full node keeps its own mempool. It holds transactions that were broadcast but not yet included in a block."
+    },
+    {
+      "text": "Similar, not identical",
+      "narration": "The mempools are similar, but not identical."
+    },
+    {
+      "text": "Fee rate decides",
+      "narration": "Miners then rank what they see by fee rate, because blocks have roughly four million weight units of space."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Myth: There Is One Global Bitcoin Mempool",
+  "description_body": "There is no single global mempool, only each node's own view.",
+  "tags": [
+    "mempool",
+    "bitcoin node",
+    "bitcoin transactions"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "MEMPOOL MYTH",
+    "line2": "NO SINGLE POOL"
+  },
+  "sources": [
+    {
+      "title": "Learn Bitcoin: mempool",
+      "url": "https://www.learnbitcoin.com/rabbit-hole/mempool"
+    }
+  ]
+}

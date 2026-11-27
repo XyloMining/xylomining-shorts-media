@@ -1,0 +1,41 @@
+{
+  "day": "thursday",
+  "topic": "What a digital miner token represents",
+  "hook": "A digital miner is a token, not a machine in your house.",
+  "scenes": [
+    {
+      "text": "A share of hashrate",
+      "narration": "GoMining sells digital miners: NFTs that represent a share of hashrate hosted in its data centres."
+    },
+    {
+      "text": "Measured two ways",
+      "narration": "Each one has a hashrate in terahash and an efficiency in watts per terahash."
+    },
+    {
+      "text": "What you do not hold",
+      "narration": "Digital miners are not redeemable for bitcoin. Owners earn rewards, but do not hold the underlying hardware."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "What Is a Digital Miner NFT, Really?",
+  "description_body": "A digital miner is a token representing hosted hashrate, not hardware you can take home.",
+  "tags": [
+    "digital miner",
+    "GoMining NFT",
+    "cloud mining"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "A TOKEN",
+    "line2": "NOT A MACHINE"
+  },
+  "sources": [
+    {
+      "title": "Forklog: what is a digital miner",
+      "url": "https://forklog.com/en/what-is-a-digital-miner-and-how-can-you-mine-bitcoin-with-nfts/"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "day": "friday",
+  "topic": "Bitaxe solo odds",
+  "hook": "A desk miner finds a block roughly once every 17,000 years.",
+  "scenes": [
+    {
+      "text": "A tiny ASIC",
+      "narration": "A Bitaxe is an open source Bitcoin ASIC miner: one chip on a small board that runs quietly on a desk."
+    },
+    {
+      "text": "The odds",
+      "narration": "One source says a single Gamma class device would take roughly 17,000 years on average to find a block solo."
+    },
+    {
+      "text": "The honest part",
+      "narration": "It also says expected earnings are effectively zero, and a Bitaxe should not be bought as an income device."
+    }
+  ],
+  "cta": "Did you know that already? Check the link on my channel page if you want to explore digital mining.",
+  "title": "A Bitaxe Would Take About 17,000 Years to Find a Block",
+  "description_body": "A Bitaxe is a fun learning tool, not an income device.",
+  "tags": [
+    "bitaxe",
+    "solo mining",
+    "bitcoin lottery mining"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "17,000 YEARS",
+    "line2": "BITAXE SOLO ODDS"
+  },
+  "sources": [
+    {
+      "title": "TFTC: Bitaxe explained",
+      "url": "https://www.tftc.io/bitaxe-explained"
+    }
+  ]
+}

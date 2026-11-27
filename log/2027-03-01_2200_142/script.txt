@@ -1,0 +1,1 @@
+A miner finds a block, but can't spend the reward yet. The reward goes to the block's first transaction, the coinbase transaction. Coinbase outputs cannot be spent until they have 100 confirmations. After that wait, the reward is spendable like any other output. Which part surprised you? The link to explore digital mining is on my channel page.

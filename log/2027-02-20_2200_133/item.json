@@ -1,0 +1,41 @@
+{
+  "day": "saturday",
+  "topic": "How to compare two miner specs",
+  "hook": "Two spec sheets, one fair way to compare them.",
+  "scenes": [
+    {
+      "text": "Hashrate",
+      "narration": "Start with hashrate. One terahash per second means one trillion hash attempts every second."
+    },
+    {
+      "text": "Efficiency",
+      "narration": "Then check efficiency in watts per terahash. Lower is more efficient."
+    },
+    {
+      "text": "Running cost",
+      "narration": "Electricity is typically the largest ongoing cost, so efficiency and your power price decide whether mining pays."
+    }
+  ],
+  "cta": "What would you add to this list? Link on my channel page if you want to explore digital mining.",
+  "title": "How to Compare Two Mining Machines Fairly",
+  "description_body": "Compare hashrate, efficiency and running cost, in that order.",
+  "tags": [
+    "mining spec",
+    "W/TH",
+    "hashrate"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "COMPARE",
+    "line2": "TWO MINERS"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin developer guide: mining",
+      "url": "https://bitcoin.org/en/developer-guide#mining"
+    }
+  ]
+}

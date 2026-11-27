@@ -1,0 +1,45 @@
+{
+  "day": "monday",
+  "topic": "Why the 80 byte header carries a merkle root",
+  "hook": "How does one tiny header vouch for thousands of transactions?",
+  "scenes": [
+    {
+      "text": "The header is tiny",
+      "narration": "The block header is a compact bundle of 80 bytes: version, previous hash, merkle root, timestamp, nBits and nonce."
+    },
+    {
+      "text": "The merkle root",
+      "narration": "The merkle root is a single hash that commits to every transaction in the block."
+    },
+    {
+      "text": "So miners hash just the header",
+      "narration": "That is why miners only hash the header, and why changing the nonce gives them a fresh attempt."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "One Hash That Covers Every Transaction",
+  "description_body": "The merkle root lets an 80 byte header represent every transaction in a block.",
+  "tags": [
+    "merkle root",
+    "block header",
+    "bitcoin mining"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "ONE HASH",
+    "line2": "COVERS EVERYTHING"
+  },
+  "sources": [
+    {
+      "title": "Blockstream glossary: block header",
+      "url": "https://help.blockstream.com/education/glossary/block-header"
+    },
+    {
+      "title": "Bitcoin developer guide: block chain",
+      "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+    }
+  ]
+}

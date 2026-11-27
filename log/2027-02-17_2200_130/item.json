@@ -1,0 +1,41 @@
+{
+  "day": "wednesday",
+  "topic": "Hashprice in plain English",
+  "hook": "Miners use one number to judge what hashrate is worth.",
+  "scenes": [
+    {
+      "text": "Hashprice",
+      "narration": "Hashprice is the expected value of one petahash per second of hashrate, per day."
+    },
+    {
+      "text": "What moves it",
+      "narration": "In bitcoin it depends on the block subsidy, transaction fees and network difficulty."
+    },
+    {
+      "text": "In dollars too",
+      "narration": "In dollars it also depends on the price of bitcoin, so it moves around."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "What Is Hashprice? Simple Explanation",
+  "description_body": "Hashprice summarises what hashrate is expected to earn per day, and it changes constantly.",
+  "tags": [
+    "hashprice",
+    "bitcoin mining profitability",
+    "hashrate"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "HASHPRICE",
+    "line2": "WHAT IS IT?"
+  },
+  "sources": [
+    {
+      "title": "Luxor: hashprice",
+      "url": "https://docs.luxor.tech/hashrateindex/hashprice"
+    }
+  ]
+}

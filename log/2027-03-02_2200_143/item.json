@@ -1,0 +1,45 @@
+{
+  "day": "wednesday",
+  "topic": "How the difficulty target relates to hashing",
+  "hook": "Bitcoin's difficulty is really a number your hash must beat.",
+  "scenes": [
+    {
+      "text": "The target",
+      "narration": "The target is a 256 bit number shared by all Bitcoin clients. A block's hash must be lower than or equal to it."
+    },
+    {
+      "text": "Lower is harder",
+      "narration": "The lower the target, the harder it is to generate a block."
+    },
+    {
+      "text": "Retargeting",
+      "narration": "Every 2016 blocks, clients adjust it, and one retarget never changes the target by more than a factor of four."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "The Lower the Target, the Harder the Block",
+  "description_body": "Difficulty is a target your block hash must come in under.",
+  "tags": [
+    "bitcoin target",
+    "difficulty adjustment",
+    "proof of work"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "THE TARGET",
+    "line2": "LOWER = HARDER"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin Wiki: target",
+      "url": "https://en.bitcoin.it/wiki/Target"
+    },
+    {
+      "title": "Bitcoin developer guide: block chain",
+      "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "day": "sunday",
+  "topic": "Weekly recap scams fees lifespan",
+  "hook": "Three things worth checking before you commit to any mining setup.",
+  "scenes": [
+    {
+      "text": "Warning signs",
+      "narration": "Promised returns and pressure to act fast are classic warning signs."
+    },
+    {
+      "text": "Fees",
+      "narration": "Pool fees come out of your earnings, so read the terms."
+    },
+    {
+      "text": "Lifespan",
+      "narration": "A machine's economic life can be much shorter than its physical life."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Weekly Recap: Warning Signs, Fees and Lifespan",
+  "description_body": "Check the warning signs, the fees and the lifespan before committing.",
+  "tags": [
+    "bitcoin mining recap",
+    "mining checklist",
+    "mining risks"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "RECAP",
+    "line2": "SCAMS, FEES, LIFESPAN"
+  },
+  "sources": [
+    {
+      "title": "SEC investor alert: fraudulent crypto websites",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-watch-out-fraudulent-digital-asset-and-crypto-trading-websites"
+    },
+    {
+      "title": "ViaBTC: mining pool fees",
+      "url": "https://www.viabtc.com/blog/Mining-what-are-mining-pool-fees-ppsppsfppspplns-fee-structures-487"
+    },
+    {
+      "title": "ViaBTC: how long does an ASIC miner last",
+      "url": "https://www.viabtc.com/en/blog/Insights-how-long-does-an-asic-miner-last-physical-vs-economic-life-in-2026-647"
+    }
+  ]
+}

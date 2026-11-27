@@ -1,0 +1,41 @@
+{
+  "day": "saturday",
+  "topic": "Crypto scam warning signs",
+  "hook": "Before you send money anywhere, check for these warning signs.",
+  "scenes": [
+    {
+      "text": "Promised returns",
+      "narration": "The SEC lists promises of high returns as a warning sign."
+    },
+    {
+      "text": "Pressure and jargon",
+      "narration": "Others are pressure to act fast, complicated jargon, unlicensed sellers and unsolicited contact."
+    },
+    {
+      "text": "Pay to withdraw",
+      "narration": "Another is being asked to pay more just to withdraw profits. If it sounds too good to be true, it probably is."
+    }
+  ],
+  "cta": "What would you add to this list? Link on my channel page if you want to explore digital mining.",
+  "title": "7 Warning Signs of a Fake Crypto Offer",
+  "description_body": "The SEC's investor alert lists the common signs of fraudulent crypto offers.",
+  "tags": [
+    "crypto scams",
+    "SEC investor alert",
+    "mining scams"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "RED FLAGS",
+    "line2": "FAKE CRYPTO OFFERS"
+  },
+  "sources": [
+    {
+      "title": "SEC investor alert: fraudulent crypto websites",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-watch-out-fraudulent-digital-asset-and-crypto-trading-websites"
+    }
+  ]
+}

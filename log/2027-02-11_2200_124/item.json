@@ -1,0 +1,45 @@
+{
+  "day": "thursday",
+  "topic": "Power vs efficiency upgrades",
+  "hook": "Two upgrade buttons, and they do different jobs.",
+  "scenes": [
+    {
+      "text": "Two upgrades",
+      "narration": "GoMining's docs say you can upgrade a miner's computing power in terahash, and its energy efficiency in watts per terahash."
+    },
+    {
+      "text": "Why both matter",
+      "narration": "Daily bitcoin rewards are proportional to a miner's power and efficiency, per the docs."
+    },
+    {
+      "text": "Costs still apply",
+      "narration": "Upgrading does not remove maintenance, and net rewards still vary with price and difficulty."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Digital Miner Upgrades: Power or Efficiency?",
+  "description_body": "Power and efficiency are separate levers on a digital miner, and results still vary.",
+  "tags": [
+    "GoMining upgrade",
+    "TH/s",
+    "W/TH"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "TWO LEVERS",
+    "line2": "POWER VS EFFICIENCY"
+  },
+  "sources": [
+    {
+      "title": "GoMining docs: miners",
+      "url": "https://docs.gomining.com/en/product/miners"
+    },
+    {
+      "title": "GoMining docs: maintenance fees and discounts",
+      "url": "https://docs.gomining.com/en/product/miners/maintenance-fees-and-discounts"
+    }
+  ]
+}

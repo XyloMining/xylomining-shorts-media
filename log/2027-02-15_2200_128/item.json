@@ -1,0 +1,45 @@
+{
+  "day": "monday",
+  "topic": "What a Bitcoin full node does",
+  "hook": "Miners get the headlines, but who checks their work?",
+  "scenes": [
+    {
+      "text": "Nodes check every block",
+      "narration": "Each full node validates blocks on its own, using the same consensus rules."
+    },
+    {
+      "text": "Valid and unspent only",
+      "narration": "A block is accepted only if all transactions in it are valid and not already spent."
+    },
+    {
+      "text": "Hard to make, easy to check",
+      "narration": "Finding a block takes huge effort. Checking its proof of work is cheap, so anyone can verify a miner's claim."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "What Does a Bitcoin Full Node Actually Do?",
+  "description_body": "Full nodes independently validate blocks, which keeps miners honest.",
+  "tags": [
+    "bitcoin node",
+    "full node",
+    "bitcoin validation"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "WHO CHECKS?",
+    "line2": "WHAT NODES DO"
+  },
+  "sources": [
+    {
+      "title": "Bitcoin developer guide: block chain",
+      "url": "https://developer.bitcoin.org/devguide/block_chain.html"
+    },
+    {
+      "title": "Bitcoin whitepaper",
+      "url": "https://bitcoin.org/bitcoin.pdf"
+    }
+  ]
+}

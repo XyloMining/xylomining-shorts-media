@@ -1,0 +1,41 @@
+{
+  "day": "thursday",
+  "topic": "GoMining maintenance discounts",
+  "hook": "GoMining says some users pay less maintenance than others.",
+  "scenes": [
+    {
+      "text": "Paying with GOMINING",
+      "narration": "GoMining's docs say paying maintenance with GOMINING tokens can give a discount of up to twenty percent."
+    },
+    {
+      "text": "VIP and streaks",
+      "narration": "VIP status gives a discount that grows with level, and a daily service button streak adds a small one."
+    },
+    {
+      "text": "Terms can change",
+      "narration": "Those terms can change, so check the official docs before you rely on any of it."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "How GoMining Maintenance Discounts Work",
+  "description_body": "Discounts reduce maintenance, but terms change and nothing here is a promise of results.",
+  "tags": [
+    "GoMining discounts",
+    "GOMINING token",
+    "maintenance fee"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "DISCOUNTS",
+    "line2": "WHAT GOMINING SAYS"
+  },
+  "sources": [
+    {
+      "title": "GoMining docs: maintenance fees and discounts",
+      "url": "https://docs.gomining.com/en/product/miners/maintenance-fees-and-discounts"
+    }
+  ]
+}

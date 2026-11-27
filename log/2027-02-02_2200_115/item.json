@@ -1,0 +1,41 @@
+{
+  "day": "tuesday",
+  "topic": "Myth: low-fee transactions are invalid",
+  "hook": "Myth: if your fee is low, your Bitcoin transaction is rejected.",
+  "scenes": [
+    {
+      "text": "Valid, but waiting",
+      "narration": "A low-fee transaction is valid. It just sits in the mempool, and it can wait a long time."
+    },
+    {
+      "text": "Miners rank by fee rate",
+      "narration": "Miners rank transactions by fee rate, which is fee divided by size, because block space is scarce."
+    },
+    {
+      "text": "The honest catch",
+      "narration": "When a mempool fills up, the lowest fee-rate transactions are dropped."
+    }
+  ],
+  "cta": "Which part surprised you? The link to explore digital mining is on my channel page.",
+  "title": "Myth: A Low-Fee Bitcoin Transaction Is Invalid",
+  "description_body": "Low-fee transactions are valid, but miners prioritise higher fee rates when space is scarce.",
+  "tags": [
+    "bitcoin fees",
+    "mempool",
+    "bitcoin transaction"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Crypto"
+  ],
+  "thumbnail": {
+    "line1": "NOT INVALID",
+    "line2": "JUST SLOW"
+  },
+  "sources": [
+    {
+      "title": "Learn Bitcoin: mempool",
+      "url": "https://www.learnbitcoin.com/rabbit-hole/mempool"
+    }
+  ]
+}
