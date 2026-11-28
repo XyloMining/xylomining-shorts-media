@@ -85,7 +85,7 @@
   "maintenance_usd_total": 18.25,
   "net_usd_total": 5.3,
   "note": "Same method as week 2 (gross = income BTC x btcCourseInUsd; maintenance = 'c1+c2 in GMT' x gmtPrice). Power constant at 119.76 TH all week (no TH added). Reinvestment flags in the CSV are not interpreted; ask the user what happened to the 22-27 Nov rewards before the video says. Week 2 file had 15-20 Nov and week 3 starts at 21 Nov, so the two weeks are contiguous.",
-  "user_note": "Confirmed by user (28 Nov): this weekend's (28-29 Nov) GoMining rewards are taken as a BTC payout instead of being reinvested in GMT or TH."
+  "user_note": "Confirmed by user (28 Nov): this weekend's (28-29 Nov) GoMining rewards are taken as a BTC payout instead of being reinvested in GMT or TH. User (28 Nov): the same will apply next week (29 Nov - 5 Dec): rewards taken as BTC payout, no reinvestment in GMT or TH, so power should stay at 119.76 TH."
  },
  "honeygain": {
   "transferred_to_jumptask_credits_at_2026-11-28": 3889.04,
