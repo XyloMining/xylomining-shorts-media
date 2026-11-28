@@ -84,14 +84,16 @@
   "gross_usd_total": 23.56,
   "maintenance_usd_total": 18.25,
   "net_usd_total": 5.3,
-  "note": "Same method as week 2 (gross = income BTC x btcCourseInUsd; maintenance = 'c1+c2 in GMT' x gmtPrice). Power constant at 119.76 TH all week (no TH added). Reinvestment flags in the CSV are not interpreted; ask the user what happened to the 22-27 Nov rewards before the video says. Week 2 file had 15-20 Nov and week 3 starts at 21 Nov, so the two weeks are contiguous."
+  "note": "Same method as week 2 (gross = income BTC x btcCourseInUsd; maintenance = 'c1+c2 in GMT' x gmtPrice). Power constant at 119.76 TH all week (no TH added). Reinvestment flags in the CSV are not interpreted; ask the user what happened to the 22-27 Nov rewards before the video says. Week 2 file had 15-20 Nov and week 3 starts at 21 Nov, so the two weeks are contiguous.",
+  "user_note": "User (28 Nov): 'I am reinvesting in btc this weekend from gomining earnings.' Recorded as stated: weekend (28-29 Nov) earnings go to BTC rather than extra TH. Exact mechanics (payout vs reinvest) not specified; ask before the video describes it."
  },
  "honeygain": {
   "transferred_to_jumptask_credits_at_2026-11-28": 3889.04,
   "previous_2026-11-22": 2743.8,
   "week3_credits_estimate": 1145.24,
   "week3_usd_estimate": 1.15,
-  "note": "Screenshot 'Transferred to Jumptask 3,889.04'; week 3 = difference from 2,743.80; 1000 credits = $1. Still unconfirmed that this is all-time and nothing sits in the Honeygain wallet."
+  "note": "Confirmed by user (28 Nov): 3,889.04 credits is the total earned (all-time) on Honeygain. Week 3 = difference from 2,743.80; 1000 credits = $1.",
+  "all_time_confirmed": true
  },
  "gpu_mining_app_stats": {
   "app": "Unmineable",

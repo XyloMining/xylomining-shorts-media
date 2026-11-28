@@ -80,7 +80,7 @@
   "transferred_to_jumptask_credits_at_2026-11-22": 2743.8,
   "week2_credits_estimate": 1291.92,
   "week2_usd_estimate": 1.29,
-  "note": "Screenshot 'Transferred to Jumptask 2,743.80' assumed to be all-time earned since 6 Nov (previous all-time 1,451.88 at 14 Nov); week 2 = difference; 1000 credits = $1. CONFIRM this is all-time and no balance remains in the Honeygain wallet."
+  "note": "Screenshot 'Transferred to Jumptask 2,743.80' assumed to be all-time earned since 6 Nov (previous all-time 1,451.88 at 14 Nov); week 2 = difference; 1000 credits = $1. CONFIRM this is all-time and no balance remains in the Honeygain wallet. CONFIRMED by user 28 Nov: Honeygain figure is total earned (all-time)."
  },
  "gpu_mining_app_stats": {
   "app": "Unmineable",
