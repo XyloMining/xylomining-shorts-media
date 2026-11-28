@@ -1,0 +1,128 @@
+{
+ "captured": "2026-11-28, from the user's phone screenshots and GoMining nft_incomes.csv, for the long-form video (publish Sun 6 Dec 2026 20:00 Sydney)",
+ "gomining": {
+  "source": "2026-11-21-2026-11-28_nft_incomes.csv (rows present: 21-27 Nov; 21 and 27 Nov have two rows each, summed)",
+  "days": [
+   {
+    "date": "2026-11-21",
+    "gross_btc": 5.617e-05,
+    "btc_usd": 58972.0,
+    "gross_usd": 3.31,
+    "maintenance_gmt": 7.57,
+    "gmt_price": 0.3452,
+    "maintenance_usd": 2.61,
+    "net_usd": 0.7,
+    "power_th": 119.76
+   },
+   {
+    "date": "2026-11-22",
+    "gross_btc": 5.601e-05,
+    "btc_usd": 60089.0,
+    "gross_usd": 3.37,
+    "maintenance_gmt": 7.22,
+    "gmt_price": 0.3615,
+    "maintenance_usd": 2.61,
+    "net_usd": 0.75,
+    "power_th": 119.76
+   },
+   {
+    "date": "2026-11-23",
+    "gross_btc": 5.549e-05,
+    "btc_usd": 60865.0,
+    "gross_usd": 3.38,
+    "maintenance_gmt": 7.21,
+    "gmt_price": 0.3623,
+    "maintenance_usd": 2.61,
+    "net_usd": 0.77,
+    "power_th": 119.76
+   },
+   {
+    "date": "2026-11-24",
+    "gross_btc": 5.595e-05,
+    "btc_usd": 60398.0,
+    "gross_usd": 3.38,
+    "maintenance_gmt": 7.12,
+    "gmt_price": 0.3666,
+    "maintenance_usd": 2.61,
+    "net_usd": 0.77,
+    "power_th": 119.76
+   },
+   {
+    "date": "2026-11-25",
+    "gross_btc": 5.602e-05,
+    "btc_usd": 59430.0,
+    "gross_usd": 3.33,
+    "maintenance_gmt": 7.25,
+    "gmt_price": 0.3604,
+    "maintenance_usd": 2.61,
+    "net_usd": 0.72,
+    "power_th": 119.76
+   },
+   {
+    "date": "2026-11-26",
+    "gross_btc": 5.597e-05,
+    "btc_usd": 60567.0,
+    "gross_usd": 3.39,
+    "maintenance_gmt": 7.12,
+    "gmt_price": 0.3669,
+    "maintenance_usd": 2.61,
+    "net_usd": 0.78,
+    "power_th": 119.76
+   },
+   {
+    "date": "2026-11-27",
+    "gross_btc": 5.605e-05,
+    "btc_usd": 60708.0,
+    "gross_usd": 3.4,
+    "maintenance_gmt": 7.0,
+    "gmt_price": 0.3687,
+    "maintenance_usd": 2.58,
+    "net_usd": 0.82,
+    "power_th": 119.76
+   }
+  ],
+  "gross_usd_total": 23.56,
+  "maintenance_usd_total": 18.25,
+  "net_usd_total": 5.3,
+  "note": "Same method as week 2 (gross = income BTC x btcCourseInUsd; maintenance = 'c1+c2 in GMT' x gmtPrice). Power constant at 119.76 TH all week (no TH added). Reinvestment flags in the CSV are not interpreted; ask the user what happened to the 22-27 Nov rewards before the video says. Week 2 file had 15-20 Nov and week 3 starts at 21 Nov, so the two weeks are contiguous."
+ },
+ "honeygain": {
+  "transferred_to_jumptask_credits_at_2026-11-28": 3889.04,
+  "previous_2026-11-22": 2743.8,
+  "week3_credits_estimate": 1145.24,
+  "week3_usd_estimate": 1.15,
+  "note": "Screenshot 'Transferred to Jumptask 3,889.04'; week 3 = difference from 2,743.80; 1000 credits = $1. Still unconfirmed that this is all-time and nothing sits in the Honeygain wallet."
+ },
+ "gpu_mining_app_stats": {
+  "app": "Unmineable",
+  "unit": "USD",
+  "mining_balance": 0.59072,
+  "referral_balance": 0,
+  "total_balance": 0.59072,
+  "past_24h": 0.667964,
+  "past_7d": 3.120584,
+  "past_30d": 11.036296,
+  "total_paid": 24.087079,
+  "paid_since_week2": 3.63772,
+  "note": "Totals across both GPUs. 7-day total is up from 1.507905 last week. Paid-out jump (3.64) vs 7d rewards (3.12) is the earlier 1.14 balance being paid; balance 0.59 remains."
+ },
+ "gpu_4070_week3": {
+  "user_input": "4070 ran about 24 hours this week (user estimate).",
+  "hours_on": 24,
+  "power_basis": "Past real PC power log (10-17 Nov): average 165.9 W over its sessions (7.63 kWh over 46 h); 221.6 W average while the GPU was over 100 W.",
+  "kwh_at_165_9w": 3.98,
+  "electricity_aud_at_165_9w": 1.31,
+  "kwh_at_221_6w": 5.32,
+  "electricity_aud_at_221_6w": 1.76,
+  "tariff_aud_per_kwh": 0.33,
+  "aud_usd": 0.7053,
+  "revenue_both_gpus_7d_usd": 3.120584,
+  "est_2050_share_usd": 1.19,
+  "est_2050_basis": "0.17 USD/day (user figure used in week 1) x 7 days; assumes the 2050 laptop mined all week",
+  "gpu_4070_revenue_usd": 1.931,
+  "gpu_4070_revenue_aud": 2.74,
+  "profit_aud_at_165_9w": 1.43,
+  "profit_aud_at_221_6w": 0.98,
+  "caution": "The 4070 revenue is a remainder (total minus assumed 2050 share), so it is sensitive to the 2050 assumption and to the 24 h estimate. 2050 laptop electricity is not costed. Headline uses 165.9 W for consistency with the week-1 method; 221.6 W is the more loaded case. Confirm 2050 hours and the 4070 hours if the video quotes a 4070 figure."
+ }
+}
