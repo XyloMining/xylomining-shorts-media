@@ -1,0 +1,2 @@
+file '/home/claude/xylomining-shorts-media/longform/out/honeygain-vs-gomining-vs-gpu-mining/endcard/base.mp4'
+file '/home/claude/xylomining-shorts-media/longform/out/honeygain-vs-gomining-vs-gpu-mining/endcard/card.mp4'

@@ -9,7 +9,7 @@ Chapters:
 3:25 Side by side
 4:16 Next steps
 
-Full write-up of the month and all my links: https://xylomining.github.io/honeygain-vs-gomining-vs-gpu-mining/
+Full write-up of the month and all my links: https://bit.ly/xylomonth
 
 Join GoMining: https://xylomining.github.io/referrals/gomining
 Join Honeygain: https://xylomining.github.io/referrals/honeygain
