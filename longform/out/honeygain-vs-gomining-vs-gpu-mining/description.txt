@@ -9,9 +9,13 @@ Chapters:
 3:25 Side by side
 4:16 Next steps
 
-Join GoMining: https://xylomining.github.io/referrals/gomining
+Full write-up of the month and all my links: https://xylomining.github.io/honeygain-vs-gomining-vs-gpu-mining/
 
-This is a referral link, and I may receive a benefit if you sign up. Digital mining involves costs and risks, and returns are not guaranteed. This is not financial advice.
+Join GoMining: https://xylomining.github.io/referrals/gomining
+Join Honeygain: https://xylomining.github.io/referrals/honeygain
+Join Unmineable (code U-99NZ4B): https://xylomining.github.io/referrals/unmineable
+
+These are referral links, and I may receive a benefit if you sign up. Mining and apps like these involve costs and risks, and returns are not guaranteed. My numbers are my own and not typical. This is not financial advice.
 
 Sources:
 - Honeygain: How does Honeygain work?: https://www.honeygain.com/features
