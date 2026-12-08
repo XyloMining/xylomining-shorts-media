@@ -1,0 +1,245 @@
+{
+ "slug": "honeygain-vs-gomining-vs-gpu-mining",
+ "title": "Honeygain vs GoMining vs GPU Mining: My Real Numbers After a Month",
+ "thumbnail": {
+  "line1": "WHICH PAID MORE?",
+  "line2": "Honeygain vs GoMining vs GPU mining"
+ },
+ "intro": "I ran Honeygain, a GoMining digital miner and GPU mining (via Unmineable) side by side for about a month and compared what each paid after costs. These are my own numbers from my own apps and exports: not typical, not a promise, and some are estimates. Educational only.",
+ "tags": [
+  "honeygain vs gomining",
+  "honeygain review",
+  "gomining review",
+  "gpu mining",
+  "unmineable",
+  "digital miner",
+  "bitcoin mining",
+  "passive income",
+  "gomining maintenance",
+  "bitcoin 2026",
+  "crypto mining"
+ ],
+ "sources": [
+  [
+   "Honeygain: How does Honeygain work?",
+   "https://www.honeygain.com/features"
+  ],
+  [
+   "Forklog: What is a digital miner",
+   "https://forklog.com/en/what-is-a-digital-miner-and-how-can-you-mine-bitcoin-with-nfts/"
+  ]
+ ],
+ "chapters": [
+  {
+   "name": "Introduction",
+   "scenes": [
+    {
+     "text": "Which one earns more?",
+     "visual": {
+      "type": "none"
+     },
+     "narration": "I ran three ways of earning side by side for about a month: Honeygain, a GoMining digital miner, and GPU mining on my own graphics cards. These are my real numbers. They are not typical results, they are not a promise, and some of them are rough estimates. Here is what each one paid, what it cost, and what surprised me."
+    }
+   ]
+  },
+  {
+   "name": "The setup",
+   "scenes": [
+    {
+     "text": "Three ways to earn",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "Honeygain: spare internet",
+       "GoMining: about 120 terahash",
+       "GPU: 2050 laptop and 4070 PC"
+      ]
+     },
+     "narration": "First, the setup. Honeygain pays credits for sharing your spare internet bandwidth, and one thousand credits is worth one dollar. My GoMining digital miner is about one hundred and twenty terahash, and it earns daily Bitcoin rewards minus a maintenance charge. For GPU mining I use two machines, a laptop with a 2050 graphics card and a PC with a 4070, mining through Unmineable. All three apps show earnings in dollars, which keeps the comparison fair."
+    },
+    {
+     "text": "The rules of this test",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "GoMining: after maintenance",
+       "GPU: electricity taken off separately",
+       "Weekly snapshots, some days missing"
+      ]
+     },
+     "narration": "A few rules. GoMining numbers are after the maintenance charge, which covers electricity and service. GPU numbers are the app's rewards, and I take off electricity separately. I took snapshots from my own apps and exports about once a week, so some days are missing, and I will say where."
+    }
+   ]
+  },
+  {
+   "name": "Honeygain",
+   "scenes": [
+    {
+     "text": "Honeygain: the small, steady one",
+     "visual": {
+      "type": "image",
+      "path": "longform/shots/honeygain_2026-12-08.png"
+     },
+     "narration": "Honeygain first. Since I started on the sixth of November, the app shows nearly 7,000 credits earned, which is 6 dollars and 97 cents. The first three weekly totals were 1 dollar and 42 cents, 1 dollar and 29 cents, then 1 dollar and 15 cents. The last stretch, a little over ten days, added 3 dollars and 8 cents."
+    },
+    {
+     "text": "Small, but it only goes up",
+     "visual": {
+      "type": "stat",
+      "value": "$6.97",
+      "caption": "earned since 6 Nov"
+     },
+     "narration": "It is the smallest of the three, but it is steady, and the total only moves one way: up. There is no price to watch and no reward protection to worry about. It just keeps adding credits."
+    }
+   ]
+  },
+  {
+   "name": "GoMining digital miner",
+   "scenes": [
+    {
+     "text": "GoMining: the biggest earner",
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "7-13 Nov",
+        8.05,
+        "$8.05"
+       ],
+       [
+        "15-20 Nov",
+        5.56,
+        "$5.56"
+       ],
+       [
+        "21-27 Nov",
+        5.3,
+        "$5.30"
+       ],
+       [
+        "1-7 Dec",
+        1.75,
+        "$1.75"
+       ]
+      ],
+      "footer": "Net of maintenance. My own exports; 27 days, some days missing."
+     },
+     "narration": "Now the GoMining digital miner, the biggest earner here. These bars are my rewards after maintenance for four exports. The first week, 8 dollars and 5 cents. Then 5 dollars and 56 cents over six days, 5 dollars and 30 cents, and 1 dollar and 75 cents in the first week of December. Across those 27 days, that adds up to 20 dollars and 66 cents after maintenance. I took the rewards as Bitcoin payouts, and the dollar values use each day's rate."
+    },
+    {
+     "text": "The gap is thin",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "Reward before maintenance: about $3.40",
+       "Maintenance: about $2.60",
+       "What is left: under a dollar"
+      ]
+     },
+     "narration": "Why the drop? Look at the daily numbers. In the November exports, a day brought in about 3 dollars and 40 cents before maintenance, and maintenance took about 2 dollars and 60 cents, which left less than a dollar. That gap is thin. When Bitcoin's price fell in early December, the reward in dollars fell while maintenance stayed roughly where it was, and by the fourth of December I was left with 20 cents."
+    },
+    {
+     "text": "Reward protection",
+     "visual": {
+      "type": "flow",
+      "items": [
+       "Bitcoin price drops",
+       "Reward protection kicks in",
+       "No reward, no maintenance charge"
+      ]
+     },
+     "narration": "Then something I had not planned for. When Bitcoin's price dropped below the protection threshold, my account went into reward protection for a few days. Those days showed no reward and no maintenance charge, so I spent nothing on electricity or maintenance, and I earned nothing from the miner either. A small part of the miner kept running, but its reward and its charge almost cancelled out."
+    }
+   ]
+  },
+  {
+   "name": "GPU mining",
+   "scenes": [
+    {
+     "text": "GPU mining: the Unmineable app",
+     "visual": {
+      "type": "image",
+      "path": "longform/shots/unmineable_2026-12-08.png",
+      "footer": "Latest snapshot, 8 Dec: 7-day rewards 2.449837"
+     },
+     "narration": "Now GPU mining. The Unmineable app showed 3 dollars and 14 cents, 1 dollar and 51 cents, 3 dollars and 12 cents, and 2 dollars and 45 cents across four seven-day snapshots, covering both graphics cards. That is 10 dollars and 22 cents in total."
+    },
+    {
+     "text": "But GPUs run on electricity",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "2050 laptop: about 45 watts",
+       "Tariff: 33 cents per kilowatt hour (AUD)",
+       "4070 PC: about 166 watts average"
+      ]
+     },
+     "narration": "But GPUs run on electricity. My 2050 laptop pulls about 45 watts, and at my tariff of 33 Australian cents per kilowatt hour, running it around the clock costs about 7 dollars and 4 cents over 28 days. The 4070 PC pulled about 166 watts on average in my power log, and it earned very little. Add it up and GPU mining was roughly break even at best, and my 4070 hours are only partly measured."
+    }
+   ]
+  },
+  {
+   "name": "Side by side",
+   "scenes": [
+    {
+     "text": "Side by side",
+     "visual": {
+      "type": "bars",
+      "items": [
+       [
+        "GoMining (after maintenance)",
+        20.66,
+        "$20.66"
+       ],
+       [
+        "Honeygain",
+        6.97,
+        "$6.97"
+       ],
+       [
+        "GPU (after electricity, estimate)",
+        0.5,
+        "~$0"
+       ]
+      ],
+      "footer": "27, 33 and 28 days. Not typical results."
+     },
+     "narration": "Side by side, over roughly a month. GoMining, 20 dollars and 66 cents after maintenance. Honeygain, 6 dollars and 97 cents. GPU mining, roughly break even after electricity, and that one is an estimate. The windows are not identical, so treat this as a rough picture, not an exact scoreboard."
+    },
+    {
+     "text": "What this does not tell you",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "Money in is different for each",
+       "Miner cost is not included",
+       "Moves with Bitcoin's price"
+      ]
+     },
+     "narration": "This is not an even fight on money put in. Honeygain needs no miner. GoMining needs a digital miner, which has a cost, and I have left that cost out of these numbers. And GoMining swings with Bitcoin's price, as the last two weeks showed. Past results here say nothing about what happens next."
+    },
+    {
+     "text": "My takeaway",
+     "visual": {
+      "type": "none"
+     },
+     "narration": "For me, over this month, the GoMining miner earned the most, but it also moved the most, and it went quiet when the price fell. Honeygain was small and steady. GPU mining barely covered its own electricity. If you are choosing between them, start with the number that matters most: what is left after costs."
+    }
+   ]
+  },
+  {
+   "name": "Next steps",
+   "scenes": [
+    {
+     "text": "Check the numbers yourself",
+     "visual": {
+      "type": "none"
+     },
+     "narration": "If you want to look at GoMining yourself, my referral link is in the description. It is a referral link, I may receive a benefit if you sign up, mining has costs and risks, and this is not financial advice. Which one would you test first? Tell me in the comments.",
+     "cta": true
+    }
+   ]
+  }
+ ],
+ "hashtags": "#Bitcoin #BitcoinMining #Honeygain #GPUmining"
+}

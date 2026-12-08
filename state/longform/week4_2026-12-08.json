@@ -1,0 +1,22 @@
+{
+ "captured": "2026-12-08, from GoMining 2026-12-01-2026-12-08_nft_incomes.csv and the user's phone screenshots (Honeygain, Unmineable), for the long-form video (publish Thu 10 Dec 2026 07:00 Sydney, confirmed by user on 8 Dec)",
+ "gomining": {
+  "days": [
+   {"date": "2026-12-01", "gross_usd": 3.12, "maintenance_usd": 2.61, "net_usd": 0.51},
+   {"date": "2026-12-02", "gross_usd": 3.14, "maintenance_usd": 2.62, "net_usd": 0.52},
+   {"date": "2026-12-03", "gross_usd": 3.11, "maintenance_usd": 2.60, "net_usd": 0.51, "note": "BTC payout day (reinvestmentInToken false)"},
+   {"date": "2026-12-04", "gross_usd": 2.83, "maintenance_usd": 2.63, "net_usd": 0.20},
+   {"date": "2026-12-05", "gross_usd": 0.07, "maintenance_usd": 0.07, "net_usd": 0.00, "note": "117.20 TH under reward protection; only the 3.56 TH group earned"},
+   {"date": "2026-12-06", "gross_usd": 0.00, "maintenance_usd": 0.00, "net_usd": 0.00, "note": "120.76 TH under reward protection"},
+   {"date": "2026-12-07", "gross_usd": 0.07, "maintenance_usd": 0.07, "net_usd": 0.00, "note": "117.20 TH under reward protection; only the 3.56 TH group earned"}
+  ],
+  "gross_usd_total": 12.34,
+  "maintenance_usd_total": 10.60,
+  "net_usd_total": 1.75,
+  "reward_protection": "CSV shows the main miners protected on 5, 6 and 7 Dec (3 days); the user said 2 days. Video says 'a few days'. Protected rows carry hypothetical c1/c2 costs that were waived (user: nothing spent), so maintenance is counted only on unprotected rows.",
+  "gaps": "No rows for 14 Nov and 28-30 Nov. 27 documented days in total.",
+  "btc_usd_range": "59,225 (3 Dec) to 42,918 (6 Dec) per CSV"
+ },
+ "honeygain": {"total_credits_all_time_2026-12-08": 6969.96, "total_usd": 6.97, "since_2026-11-28_credits": 3080.92, "since_2026-11-28_usd": 3.08, "note": "Covers 28 Nov to 8 Dec (about 10 days), not one week."},
+ "gpu_mining_app_stats": {"app": "Unmineable", "past_24h": 0.358764, "past_7d": 2.449837, "past_30d": 10.124928, "total_paid": 27.471495, "mining_balance": 0.003823, "paid_since_week3": 3.384416, "four_snapshot_7d_total_usd": 10.22, "note": "4070 hours for 1-8 Dec not provided."}
+}

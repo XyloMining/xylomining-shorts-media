@@ -87,6 +87,33 @@ def draw_visual(d, img, vis, lt, dur, accent, ff, t):
             a = ease((lt - 0.6) / 0.5)
             sf = fit(vis["stat"], 500, 120, 90, 40, ff, max_lines=1)[0]
             d.text((cx, Y1 + 20), vis["stat"] + " total", font=sf, fill=accent + (int(255 * a),), anchor="mm")
+    elif typ == "image":
+        # user's own screenshot, pre-cropped; fitted inside the panel with a rounded frame
+        im = Image.open(vis["path"]).convert("RGBA")
+        sc = min((X1 - X0) / im.width, (Y1 - Y0) / im.height)
+        im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+        a = ease((lt - 0.2) / 0.5)
+        mask = Image.new("L", im.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, im.width - 1, im.height - 1], 28, fill=int(255 * a))
+        px, py = cx - im.width // 2, cy - im.height // 2
+        img.paste(im, (px, py), mask)
+        d.rounded_rectangle([px, py, px + im.width, py + im.height], 28, outline=accent + (int(255 * a),), width=5)
+    elif typ == "bars":
+        items = vis["items"]
+        maxv = max(v for _, v, _ in items)
+        n = len(items)
+        slot = max(1.0, (dur - 1.0) / n)
+        rh, gap = 96, 44
+        total_h = n * (rh + 50) + (n - 1) * gap
+        y = cy - total_h // 2
+        for i, (label, val, txt) in enumerate(items):
+            a = ease((lt - 0.3 - i * slot * 0.5) / 0.5)
+            lf = fit(label, X1 - X0, 44, 36, 24, ff, max_lines=1)[0]
+            d.text((X0, y), label, font=lf, fill=(255, 255, 255, int(235 * a)), anchor="lt")
+            bw = max(14, int((X1 - X0 - 190) * val / maxv * a))
+            d.rounded_rectangle([X0, y + 52, X0 + bw, y + 52 + rh - 30], 16, fill=accent + (int(235 * a),))
+            d.text((X0 + bw + 18, y + 52 + (rh - 30) // 2), txt, font=fit(txt, 180, 60, 44, 26, ff, max_lines=1)[0], fill=(255, 255, 255, int(255 * a)), anchor="lm")
+            y += rh + 50 + gap
     elif typ == "chain":
         draw_chain(d, W, 470, t, accent, 5)
 
@@ -204,7 +231,7 @@ def metadata(cfg, script, timing, scenes, total, outdir):
     lines = [f"{mmss(t)} {name}" for t, name in marks]
     desc = (f"{script['intro']}\n\nChapters:\n" + "\n".join(lines) +
             f"\n\n{cfg['description']['referral_line']}\n\n{cfg['description']['disclosure']}\n\nSources:\n" +
-            "\n".join(f"- {t}: {u}" for t, u in script["sources"]) + "\n\n#Bitcoin #BitcoinMining #HowItWorks")
+            "\n".join(f"- {t}: {u}" for t, u in script["sources"]) + "\n\n" + script.get("hashtags", "#Bitcoin #BitcoinMining #HowItWorks"))
     meta = {"title": script["title"], "description": desc, "tags": script["tags"], "category": "SCIENCE_TECHNOLOGY",
             "categoryId": "28", "privacy": "public", "madeForKids": False, "type": "long",
             "durationSeconds": round(total), "chapters": [{"start": mmss(t), "name": n} for t, n in marks]}
