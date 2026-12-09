@@ -1,4 +1,4 @@
-I ran Honeygain, a GoMining digital miner and GPU mining (via Unmineable) side by side for about a month and compared what each paid after costs. These are my own numbers from my own apps and exports: not typical, not a promise, and some are estimates. Educational only.
+Honeygain vs GoMining vs GPU mining: I ran all three side by side for about a month (roughly 30 days) and compared what each one actually paid. GoMining is shown after its maintenance charge and GPU mining after electricity. The cost of buying a GoMining miner is not included. These are my own numbers from my own apps and exports: not typical results, not a promise, and some are estimates. Educational only.
 
 Chapters:
 0:00 Introduction
