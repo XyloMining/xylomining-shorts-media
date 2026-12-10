@@ -141,33 +141,93 @@ def _external_file(cfg, workdir):
 
 
 def _split_external(src, texts, workdir):
-    """Cut one narration file into one raw file per scene. Boundaries snap to the pause nearest the word-count
-    estimate (ffmpeg silencedetect), falling back to the estimate itself. Returns the raw file paths."""
+    """Cut one narration file into one raw file per scene and measure caption timing.
+
+    Every clause (text between , . ; : ? !) is matched to a real pause in the audio (ffmpeg silencedetect) by a
+    monotonic dynamic-programming alignment against the word-count estimate, so timing is anchored to the actual
+    audio at every pause and cannot drift. Returns (raw paths, per-scene clause lists [{text,start,end}] relative
+    to each scene's own start)."""
     total = ffprobe_duration(src)
-    n = len(texts)
-    r = subprocess.run(["ffmpeg", "-i", str(src), "-af", "silencedetect=noise=-35dB:d=0.12", "-f", "null", "-"],
+    r = subprocess.run(["ffmpeg", "-i", str(src), "-af", "silencedetect=noise=-38dB:d=0.10", "-f", "null", "-"],
                        capture_output=True, text=True)
-    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
-    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-    mids = [(a + b) / 2 for a, b in zip(starts, ends) if 0.25 < (a + b) / 2 < total - 0.25]
-    words = [max(1, len(t.split())) for t in texts]
-    cum, acc = [], 0
-    for w in words[:-1]:
+    st = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r.stderr)]
+    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+    if len(en) < len(st):
+        en.append(total)
+    sil = [(max(0.0, a), b) for a, b in zip(st, en)]
+    lead = sil[0][1] if sil and sil[0][0] <= 0.05 else 0.0
+    tail = sil[-1][0] if sil and sil[-1][1] >= total - 0.05 else total
+    inner = [x for x in sil if x[0] > lead + 0.15 and x[1] < tail - 0.15]
+
+    clauses, scene_of = [], []
+    for si, t in enumerate(texts):
+        for c in [c for c in CLAUSE_SPLIT.split(t.strip()) if c]:
+            clauses.append(c)
+            scene_of.append(si)
+    wts = [max(1, len(c.split())) + (1.2 if c[-1] in ".?!" else 0.5 if c[-1] in ",;:" else 0) for c in clauses]
+    span, W = tail - lead, sum(wts)
+    est, acc = [], 0.0
+    for w in wts[:-1]:
         acc += w
-        cum.append(total * acc / sum(words))
-    cuts, last = [], 0.0
-    for est in cum:
-        cand = [m for m in mids if m > last + 0.4 and abs(m - est) <= max(2.5, total * 0.12)]
-        pick = min(cand, key=lambda m: abs(m - est)) if cand else est
-        cuts.append(pick)
-        last = pick
-    edges = [0.0, *cuts, total]
-    raws = []
-    for i in range(n):
-        raw = workdir / f"raw_{i}.wav"
-        _ff("-i", str(src), "-ss", f"{edges[i]:.3f}", "-to", f"{edges[i + 1]:.3f}", "-ar", "44100", "-ac", "1", str(raw))
+        est.append(lead + span * acc / W)
+    M, S = len(est), len(inner)
+    SKIP = 2.0
+    INF = 1e18
+    # dp[k][j]: best cost with boundary k assigned to silence j (j == -1: unassigned); choose monotonic silences
+    import functools
+
+    @functools.lru_cache(maxsize=None)
+    def best(k, jmin):
+        if k == M:
+            return 0.0, ()
+        opts = [(SKIP + best(k + 1, jmin)[0], None, jmin)]
+        for j in range(jmin, S):
+            m = (inner[j][0] + inner[j][1]) / 2
+            if abs(m - est[k]) > 6:
+                if m > est[k]:
+                    break
+                continue
+            opts.append((abs(m - est[k]) + best(k + 1, j + 1)[0], j, j + 1))
+        c, j, nj = min(opts, key=lambda o: o[0])
+        return c, ((j,) + best(k + 1, nj)[1])
+
+    import sys
+    sys.setrecursionlimit(10000)
+    pick = best(0, 0)[1]
+    # boundary positions as (end_of_previous_clause, start_of_next_clause)
+    bs = []
+    for k in range(M):
+        if pick[k] is not None:
+            bs.append(inner[pick[k]])
+        else:
+            bs.append(None)
+    # interpolate unassigned boundaries between assigned neighbours by weight
+    pts = [(lead, lead)] + [b if b else None for b in bs] + [(tail, tail)]
+    idx = [i for i, p in enumerate(pts) if p]
+    cum = [0.0]
+    for w in wts:
+        cum.append(cum[-1] + w)
+    for a_, b_ in zip(idx, idx[1:]):
+        for i in range(a_ + 1, b_):
+            lo, hi = pts[a_][1], pts[b_][0]
+            x = lo + (hi - lo) * (cum[i] - cum[a_]) / (cum[b_] - cum[a_])
+            pts[i] = (x, x)
+    n_c = len(clauses)
+    starts = [pts[i][1] for i in range(n_c)]
+    ends = [pts[i + 1][0] for i in range(n_c)]
+    # scene cut = middle of the pause after each scene's last clause (or the point if unassigned)
+    cuts, raws, out_clauses = [0.0], [], []
+    for si in range(len(texts)):
+        last = max(i for i, s_ in enumerate(scene_of) if s_ == si)
+        cuts.append(total if si == len(texts) - 1 else (ends[last] + starts[last + 1]) / 2)
+    for si in range(len(texts)):
+        t0, t1 = cuts[si], cuts[si + 1]
+        raw = workdir / f"raw_{si}.wav"
+        _ff("-i", str(src), "-ss", f"{t0:.3f}", "-to", f"{t1:.3f}", "-ar", "44100", "-ac", "1", str(raw))
         raws.append(raw)
-    return raws
+        out_clauses.append([{"text": clauses[i], "start": max(0.0, starts[i] - t0), "end": min(t1 - t0, ends[i] - t0)}
+                            for i in range(n_c) if scene_of[i] == si])
+    return raws, out_clauses
 
 
 def synthesize(cfg, narrations, workdir: pathlib.Path):
@@ -182,7 +242,7 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
     used = None
     wavs, scenes, t = [], [], 0.0
     ext = _external_file(cfg, workdir)
-    ext_raws = _split_external(ext, narrations, workdir) if ext else None
+    ext_raws, ext_clauses = _split_external(ext, [spoken(n) for n in narrations], workdir) if ext else (None, None)
     if ext:
         used = "external"
         log.info("using supplied voice-over %s", ext.name)
@@ -192,7 +252,7 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
         ok = False
         clauses = None
         if ext_raws:
-            raw, ok = ext_raws[i], True
+            raw, ok, clauses = ext_raws[i], True, ext_clauses[i]
         for name, fn in ([] if ok else (chain if used is None else [c for c in chain if c[0] == used])):
             try:
                 if name == "kokoro" and cfg["tts"].get("clause_sync"):

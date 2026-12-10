@@ -6,8 +6,8 @@ Chapters:
 1:15 Honeygain
 1:53 GoMining digital miner
 3:21 GPU mining
-4:13 Side by side
-5:17 Next steps
+4:09 Side by side
+5:14 Next steps
 
 Full write-up of the month and all my links: https://bit.ly/xylomonth
 

@@ -135,7 +135,6 @@ def render(cfg, script, outdir: pathlib.Path):
         raise RuntimeError(f"long-form length {total:.0f}s is outside {MIN_S}-{MAX_S}s")
     log.info("long-form narration %.0fs via %s", total, used)
 
-    groups = [word_groups(s["narration"], tm["speech"], n=6, clauses=tm.get("clauses")) for s, tm in zip(scenes, timing)]
     bg = make_bg(W, H)
     out = outdir / "video.mp4"
     fps = int(v["render_fps"])
@@ -183,7 +182,7 @@ def render(cfg, script, outdir: pathlib.Path):
             d = ImageDraw.Draw(img, "RGBA")
             if vis.get("footer"):
                 d.text((W // 2, 1040), vis["footer"], font=lab, fill=(255, 255, 255, 210), anchor="mm")
-            draw_caption(d, W, 880, groups[idx], lt, accent, ff)
+            # long-form has no burned-in captions (user decision, 10 Dec 2026)
             proc.stdin.write(img.convert("RGB").tobytes())
         proc.stdin.close()
         err = proc.stderr.read().decode()
