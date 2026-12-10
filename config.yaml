@@ -55,6 +55,7 @@ tts:
   voice: "en-AU-WilliamNeural"       # edge-tts voice (needs access to Microsoft; blocked in some sandboxes)
   rate: "+0%"
   words_per_second_fallback: 2.6
+  outro_file: "voiceovers/outro.mp3"  # spoken sign-off appended to EVERY video (Shorts + long-form) when the file exists
   external_dir: "voiceovers"        # drop <video folder name>.mp3 here (e.g. ElevenLabs "Blake" download) to use it instead of synthesis
 
 # --- Video ----------------------------------------------------------------------

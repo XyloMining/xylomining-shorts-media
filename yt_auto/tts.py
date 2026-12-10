@@ -128,6 +128,13 @@ def spoken(text: str) -> str:
     return text
 
 
+def _outro_file(cfg):
+    """Optional spoken sign-off (config tts.outro_file, default voiceovers/outro.mp3) appended to every video."""
+    f = pathlib.Path(cfg["tts"].get("outro_file", "voiceovers/outro.mp3"))
+    f = f if f.is_absolute() else ROOT / f
+    return f if f.exists() else None
+
+
 def _external_file(cfg, workdir):
     """A hand-supplied voice-over (e.g. downloaded from ElevenLabs) named after the video folder, if one exists:
     voiceovers/<folder>.(mp3|wav|m4a). Returns a Path or None."""
@@ -271,6 +278,15 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
         wavs.append(wav)
         scenes.append({"start": t, "end": t + speech + pad, "speech": speech, "clauses": clauses})
         t += speech + pad
+    outro = _outro_file(cfg)
+    if outro:  # channel sign-off after the last scene: extends that scene's screen time, captions unaffected
+        ow = workdir / "outro.wav"
+        _ff("-i", str(outro), "-ar", "44100", "-ac", "1", "-af", "loudnorm=I=-16:TP=-1.5,apad=pad_dur=0.2", str(ow))
+        od = ffprobe_duration(ow)
+        wavs.append(ow)
+        scenes[-1]["end"] += od
+        t += od
+        log.info("outro appended (%.1fs)", od)
     lst = workdir / "list.txt"
     lst.write_text("".join(f"file '{w.resolve().as_posix()}'\n" for w in wavs))
     out = workdir / "narration.wav"
