@@ -1,5 +1,6 @@
 """Narration. One audio file per scene so scene timings are exact.
 
+Supplied voice-over: voiceovers/<video folder>.mp3 overrides everything below (e.g. ElevenLabs downloads).
 backend auto: kokoro (offline neural, free) -> edge-tts (unofficial, needs Microsoft access)
            -> pyttsx3 (offline, Windows SAPI) -> espeak-ng -> silent timing track.
 Captions are always burned in, so a silent fallback still gives a watchable Short.
@@ -127,6 +128,48 @@ def spoken(text: str) -> str:
     return text
 
 
+def _external_file(cfg, workdir):
+    """A hand-supplied voice-over (e.g. downloaded from ElevenLabs) named after the video folder, if one exists:
+    voiceovers/<folder>.(mp3|wav|m4a). Returns a Path or None."""
+    d = pathlib.Path(cfg["tts"].get("external_dir", "voiceovers"))
+    d = d if d.is_absolute() else ROOT / d
+    for ext in ("mp3", "wav", "m4a"):
+        f = d / f"{workdir.parent.name}.{ext}"
+        if f.exists():
+            return f
+    return None
+
+
+def _split_external(src, texts, workdir):
+    """Cut one narration file into one raw file per scene. Boundaries snap to the pause nearest the word-count
+    estimate (ffmpeg silencedetect), falling back to the estimate itself. Returns the raw file paths."""
+    total = ffprobe_duration(src)
+    n = len(texts)
+    r = subprocess.run(["ffmpeg", "-i", str(src), "-af", "silencedetect=noise=-35dB:d=0.12", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+    mids = [(a + b) / 2 for a, b in zip(starts, ends) if 0.25 < (a + b) / 2 < total - 0.25]
+    words = [max(1, len(t.split())) for t in texts]
+    cum, acc = [], 0
+    for w in words[:-1]:
+        acc += w
+        cum.append(total * acc / sum(words))
+    cuts, last = [], 0.0
+    for est in cum:
+        cand = [m for m in mids if m > last + 0.4 and abs(m - est) <= max(2.5, total * 0.12)]
+        pick = min(cand, key=lambda m: abs(m - est)) if cand else est
+        cuts.append(pick)
+        last = pick
+    edges = [0.0, *cuts, total]
+    raws = []
+    for i in range(n):
+        raw = workdir / f"raw_{i}.wav"
+        _ff("-i", str(src), "-ss", f"{edges[i]:.3f}", "-to", f"{edges[i + 1]:.3f}", "-ar", "44100", "-ac", "1", str(raw))
+        raws.append(raw)
+    return raws
+
+
 def synthesize(cfg, narrations, workdir: pathlib.Path):
     """Returns (wav_path, scenes) where scenes = [{start, end, speech}] in seconds."""
     log = get_logger()
@@ -138,12 +181,19 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
              "silent": [("silent", _silent)]}[pref]
     used = None
     wavs, scenes, t = [], [], 0.0
+    ext = _external_file(cfg, workdir)
+    ext_raws = _split_external(ext, narrations, workdir) if ext else None
+    if ext:
+        used = "external"
+        log.info("using supplied voice-over %s", ext.name)
     for i, text in enumerate(narrations):
         text = spoken(text)
         raw = workdir / f"raw_{i}.audio"
         ok = False
         clauses = None
-        for name, fn in (chain if used is None else [c for c in chain if c[0] == used]):
+        if ext_raws:
+            raw, ok = ext_raws[i], True
+        for name, fn in ([] if ok else (chain if used is None else [c for c in chain if c[0] == used])):
             try:
                 if name == "kokoro" and cfg["tts"].get("clause_sync"):
                     clauses = _kokoro_clauses(cfg, text, raw)
@@ -166,7 +216,7 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
     out = workdir / "narration.wav"
     _ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out))
     master = cfg["tts"].get("master", "")
-    if master and used != "silent":
+    if master and used not in ("silent", "external"):
         mastered = workdir / "narration_master.wav"
         _ff("-i", str(out), "-af", master, "-ar", "44100", str(mastered))
         out = mastered
