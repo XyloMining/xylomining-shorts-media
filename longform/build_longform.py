@@ -129,6 +129,7 @@ def render(cfg, script, outdir: pathlib.Path):
     lcfg = copy.deepcopy(cfg)
     lcfg["tts"]["clause_sync"] = True       # measured timing so captions match the voice
     lcfg["tts"]["outro_file"] = "voiceovers/outro.mp3"   # full channel sign-off for long-form
+    lcfg["tts"]["outro_start_date"] = ""
     lcfg["tts"]["pad_seconds"] = 0.55       # slightly longer breathing room between scenes
     wav, timing, used = synthesize(lcfg, [s["narration"] for s in scenes], outdir / "audio")
     total = timing[-1]["end"] + 1.2

@@ -294,6 +294,10 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
         scenes.append({"start": t, "end": t + speech + pad, "speech": speech, "clauses": clauses})
         t += speech + pad
     outro = _outro_file(cfg)
+    start = str(cfg["tts"].get("outro_start_date", "") or "")
+    m = re.match(r"(\d{4}-\d{2}-\d{2})", workdir.parent.name)
+    if outro and start and m and m.group(1) < start:  # Shorts for slots before the start date keep no outro
+        outro = None
     if outro:  # channel sign-off after the last scene: extends that scene's screen time, captions unaffected
         ow = workdir / "outro.wav"
         target = _lufs_of(wavs)  # match the narration's own loudness so the outro never sticks out

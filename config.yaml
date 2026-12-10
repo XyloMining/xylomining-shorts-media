@@ -55,7 +55,8 @@ tts:
   voice: "en-AU-WilliamNeural"       # edge-tts voice (needs access to Microsoft; blocked in some sandboxes)
   rate: "+0%"
   words_per_second_fallback: 2.6
-  outro_file: "voiceovers/outro_short.mp3"  # sign-off appended to every Short when the file exists (long-form uses voiceovers/outro.mp3)
+  outro_file: "voiceovers/outro.mp3"   # channel sign-off appended to videos (17 s)
+  outro_start_date: "2027-01-01"      # Shorts only get the outro when their slot date is on or after this ("" = all)
   external_dir: "voiceovers"        # drop <video folder name>.mp3 here (e.g. ElevenLabs "Blake" download) to use it instead of synthesis
 
 # --- Video ----------------------------------------------------------------------
@@ -65,7 +66,7 @@ video:
   render_fps: 15            # frames drawn per second (output is encoded at 30 fps)
   tail_seconds: 0.7
   min_seconds: 18
-  max_seconds: 45
+  max_seconds: 75       # raised from 45 on 10 Dec 2026 to fit the 17 s outro
   font_path: "assets/Poppins-Bold.ttf"   # bundled (SIL Open Font License) so renders look identical everywhere
   background_music: ""      # optional: path to a track you have the licence to use
   music_volume: 0.08
