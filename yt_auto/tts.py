@@ -128,6 +128,21 @@ def spoken(text: str) -> str:
     return text
 
 
+def _lufs_of(wavs, default=-16.0):
+    """Integrated loudness (LUFS) of the given wav files joined together."""
+    try:
+        cmd = ["ffmpeg", "-nostats", "-loglevel", "info"]
+        for w in wavs:
+            cmd += ["-i", str(w)]
+        n = len(wavs)
+        cmd += ["-filter_complex", "".join(f"[{i}:a]" for i in range(n)) + f"concat=n={n}:v=0:a=1,ebur128=peak=true", "-f", "null", "-"]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        m = re.findall(r"\bI:\s+(-?[\d.]+) LUFS", r.stderr)
+        return max(-30.0, min(-14.0, float(m[-1]))) if m else default
+    except Exception:  # noqa: BLE001
+        return default
+
+
 def _outro_file(cfg):
     """Optional spoken sign-off (config tts.outro_file, default voiceovers/outro.mp3) appended to every video."""
     f = pathlib.Path(cfg["tts"].get("outro_file", "voiceovers/outro.mp3"))
@@ -281,7 +296,8 @@ def synthesize(cfg, narrations, workdir: pathlib.Path):
     outro = _outro_file(cfg)
     if outro:  # channel sign-off after the last scene: extends that scene's screen time, captions unaffected
         ow = workdir / "outro.wav"
-        _ff("-i", str(outro), "-ar", "44100", "-ac", "1", "-af", "loudnorm=I=-16:TP=-1.5,apad=pad_dur=0.2", str(ow))
+        target = _lufs_of(wavs)  # match the narration's own loudness so the outro never sticks out
+        _ff("-i", str(outro), "-ar", "44100", "-ac", "1", "-af", f"loudnorm=I={target:.1f}:TP=-1.5:LRA=7,apad=pad_dur=0.2", str(ow))
         od = ffprobe_duration(ow)
         wavs.append(ow)
         scenes[-1]["end"] += od
