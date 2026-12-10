@@ -33,34 +33,34 @@
   "privacy": "public",
   "madeForKids": false,
   "type": "long",
-  "durationSeconds": 272,
+  "durationSeconds": 338,
   "chapters": [
     {
       "start": "0:00",
       "name": "Introduction"
     },
     {
-      "start": "0:17",
+      "start": "0:23",
       "name": "The setup"
     },
     {
-      "start": "1:01",
+      "start": "1:15",
       "name": "Honeygain"
     },
     {
-      "start": "1:31",
+      "start": "1:53",
       "name": "GoMining digital miner"
     },
     {
-      "start": "2:41",
+      "start": "3:21",
       "name": "GPU mining"
     },
     {
-      "start": "3:25",
+      "start": "4:13",
       "name": "Side by side"
     },
     {
-      "start": "4:16",
+      "start": "5:17",
       "name": "Next steps"
     }
   ]

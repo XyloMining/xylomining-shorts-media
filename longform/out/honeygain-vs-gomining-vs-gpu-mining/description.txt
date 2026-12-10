@@ -2,12 +2,12 @@ Honeygain vs GoMining vs GPU mining: I ran all three side by side for about a mo
 
 Chapters:
 0:00 Introduction
-0:17 The setup
-1:01 Honeygain
-1:31 GoMining digital miner
-2:41 GPU mining
-3:25 Side by side
-4:16 Next steps
+0:23 The setup
+1:15 Honeygain
+1:53 GoMining digital miner
+3:21 GPU mining
+4:13 Side by side
+5:17 Next steps
 
 Full write-up of the month and all my links: https://bit.ly/xylomonth
 
