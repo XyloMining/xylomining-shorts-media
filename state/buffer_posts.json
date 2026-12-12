@@ -279,31 +279,6 @@
   "tiktok": "6b1707e0bfc51c0582ecbecc",
   "instagram": "6b1707e1b26bdf8b62ea640a"
  },
- "56": {
-  "youtube": "6b1707e2ecfdc19052e8a5fb",
-  "tiktok": "6b1707e2b26bdf8b62ea64c4",
-  "instagram": "6b1707e3b26bdf8b62ea64fa"
- },
- "57": {
-  "youtube": "6b1707e392dfa104904ff841",
-  "tiktok": "6b1707e4bfc51c0582ecc042",
-  "instagram": "6b1707e5ecfdc19052e8a705"
- },
- "58": {
-  "youtube": "6b1707e5bfc51c0582ecc10a",
-  "tiktok": "6b1707e6ecfdc19052e8a7c6",
-  "instagram": "6b1707e7bfc51c0582ecc16d"
- },
- "59": {
-  "youtube": "6b1707e7bfc51c0582ecc1b7",
-  "tiktok": "6b1707e8ae38af81a4137e1b",
-  "instagram": "6b1707e9cc9a540686ef304f"
- },
- "60": {
-  "youtube": "6b1707e9bfc51c0582ecc3ac",
-  "tiktok": "6b1707eab26bdf8b62ea6a04",
-  "instagram": "6b1707ebae38af81a4137fb6"
- },
  "longform_honeygain_vs_gomining_vs_gpu": {
   "tiktok": "6b17f630b33605d1190c5176",
   "instagram": "6b17f630a4ce09588b1ea8e9",
@@ -316,19 +291,58 @@
   "due": "2026-12-11T07:00:00+11:00",
   "note": "Blake voice + outro version; user deletes the 3 old posts and uploads YouTube manually"
  },
- "61": {
-  "youtube": "6b1b175aca5a90a286cc2307",
-  "tiktok": "6b1b175b299f10b829f01d1f",
-  "instagram": "6b1b175bca5a90a286cc2310"
- },
- "62": {
-  "youtube": "6b1b1775299f10b829f0239a",
-  "tiktok": "6b1b177687a8e6ef89741d68",
-  "instagram": "6b1b1776699ba699247dcaaf"
- },
  "63": {
   "youtube": "6b1b1777ca5a90a286cc328c",
   "tiktok": "6b1b1777ca5a90a286cc328d",
   "instagram": "6b1b177877b2a2a4c5fda11a"
+ },
+ "series_1_setup": {
+  "youtube": "6b1d7787eb81417f371ce2a6",
+  "tiktok": "6b1d7788f30f22d706d814d5",
+  "instagram": "6b1d7789eb81417f371ce426",
+  "due": "2026-12-13T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
+ },
+ "series_2_honeygain": {
+  "youtube": "6b1d778a6424bceeb2291056",
+  "tiktok": "6b1d778bf30f22d706d814d8",
+  "instagram": "6b1d778c669944ad5fe49d03",
+  "due": "2026-12-14T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
+ },
+ "series_3_gomining_month": {
+  "youtube": "6b1d778de4127730e1708c91",
+  "tiktok": "6b1d778d6424bceeb229105a",
+  "instagram": "6b1d778ef30f22d706d814db",
+  "due": "2026-12-15T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
+ },
+ "series_4_gomining_gap": {
+  "youtube": "6b1d778feb81417f371ceac0",
+  "tiktok": "6b1d778ff30f22d706d815df",
+  "instagram": "6b1d7790669944ad5fe49d47",
+  "due": "2026-12-16T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
+ },
+ "series_5_gpu": {
+  "youtube": "6b1d7791669944ad5fe49d48",
+  "tiktok": "6b1d7792669944ad5fe49d49",
+  "instagram": "6b1d7793eb81417f371ceb6e",
+  "due": "2026-12-17T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
+ },
+ "series_6_side_by_side": {
+  "youtube": "6b1d7793669944ad5fe49d5e",
+  "tiktok": "6b1d77946424bceeb229154e",
+  "instagram": "6b1d7795669944ad5fe49d5f",
+  "due": "2026-12-18T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
+ },
+ "series_7_takeaway": {
+  "youtube": "6b1d7796bc9ba00e327807f0",
+  "tiktok": "6b1d77966424bceeb2291557",
+  "instagram": "6b1d7797f30f22d706d8179c",
+  "due": "2026-12-19T22:00:00+11:00",
+  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
  }
 }
