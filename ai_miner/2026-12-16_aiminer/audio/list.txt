@@ -1,0 +1,5 @@
+file '/home/claude/xylomining-shorts-media/ai_miner/2026-12-16_aiminer/audio/scene_0.wav'
+file '/home/claude/xylomining-shorts-media/ai_miner/2026-12-16_aiminer/audio/scene_1.wav'
+file '/home/claude/xylomining-shorts-media/ai_miner/2026-12-16_aiminer/audio/scene_2.wav'
+file '/home/claude/xylomining-shorts-media/ai_miner/2026-12-16_aiminer/audio/scene_3.wav'
+file '/home/claude/xylomining-shorts-media/ai_miner/2026-12-16_aiminer/audio/scene_4.wav'
