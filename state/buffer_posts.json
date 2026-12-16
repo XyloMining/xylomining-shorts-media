@@ -1,348 +1,355 @@
 {
- "publisher": "buffer",
- "org": "6ad38249b692c4ab06ad53ec",
- "channels": {
-  "youtube": "6ad382fe778b240e2f3a0081",
-  "tiktok": "6ad3833b778b240e2f3a0347",
-  "instagram": "6ad3cd59778b240e2f3e1aff"
- },
- "posts": {
-  "2": {
-   "youtube": "6ad3bf11ae173d6e00cc0e38",
-   "tiktok": "6ad3bf13769b4579348da03b",
-   "instagram": "6ad3ce5bf7ec2cca4096d1f2"
+  "publisher": "buffer",
+  "org": "6ad38249b692c4ab06ad53ec",
+  "channels": {
+    "youtube": "6ad382fe778b240e2f3a0081",
+    "tiktok": "6ad3833b778b240e2f3a0347",
+    "instagram": "6ad3cd59778b240e2f3e1aff"
   },
-  "3": {
-   "youtube": "6ad3bf180a208cb32332c808",
-   "tiktok": "6ad3bf1a0b0d72757aed6b3c",
-   "instagram": "6ad431d70a208cb323494dc0"
+  "posts": {
+    "2": {
+      "youtube": "6ad3bf11ae173d6e00cc0e38",
+      "tiktok": "6ad3bf13769b4579348da03b",
+      "instagram": "6ad3ce5bf7ec2cca4096d1f2"
+    },
+    "3": {
+      "youtube": "6ad3bf180a208cb32332c808",
+      "tiktok": "6ad3bf1a0b0d72757aed6b3c",
+      "instagram": "6ad431d70a208cb323494dc0"
+    },
+    "4": {
+      "youtube": "6ad3bf1c0b0d72757aed6bb8",
+      "tiktok": "6ad3bf1e769b4579348da280",
+      "instagram": "6ad431d90a208cb323494e35"
+    },
+    "5": {
+      "youtube": "6ad3bf210a208cb32332c97e",
+      "tiktok": "6ad3bf230b0d72757aed6ca7",
+      "instagram": "6ad431db0a208cb323494e6c"
+    },
+    "6": {
+      "youtube": "6ad3bf26938409f1d09aee5f",
+      "tiktok": "6ad3bf28769b4579348da587",
+      "instagram": "6ad431dd769b457934a4a2c0"
+    },
+    "1": {
+      "youtube": "6ad3c01ae272c4918f995d1f",
+      "tiktok": "6ad3c01ce272c4918f995d77"
+    },
+    "7": {
+      "youtube": "6ad3c00c938409f1d09b0d3a",
+      "tiktok": "6ad3c017ae173d6e00cc3a03",
+      "instagram": "6ad431dfe272c4918faffc70"
+    },
+    "8": {
+      "youtube": "6ad92f8e9c05f711d3c23bd8",
+      "tiktok": "6ad92f90b71cd0e4248f38fc",
+      "instagram": "6ad92f929756ed1587c9fdea"
+    },
+    "9": {
+      "youtube": "6ad92f959756ed1587c9fe68",
+      "tiktok": "6ad92f9765ffc170d009a6f1",
+      "instagram": "6ad92f9965ffc170d009a722"
+    },
+    "10": {
+      "youtube": "6ad92f9bbc50ae7f72d6e1bb",
+      "tiktok": "6ad92f9d9756ed1587c9ff3f",
+      "instagram": "6ad92f9f9c05f711d3c23d33"
+    },
+    "11": {
+      "youtube": "6ad92fa2cfacd02600969ec9",
+      "tiktok": "6ad92fa49756ed1587ca0089",
+      "instagram": "6ad92fa69c05f711d3c23e1a"
+    },
+    "12": {
+      "youtube": "6ad92fa99756ed1587ca0137",
+      "tiktok": "6ad92fab65ffc170d009a913",
+      "instagram": "6ad92fadb71cd0e4248f3c2f"
+    },
+    "13": {
+      "youtube": "6ad92fb0b71cd0e4248f3cc9",
+      "tiktok": "6ad92fb1b71cd0e4248f3cf8",
+      "instagram": "6ad92fb3bc50ae7f72d6e5ef"
+    },
+    "14": {
+      "youtube": "6ad92fb6cfacd0260096a0a5",
+      "tiktok": "6ad92fb89756ed1587ca02e5",
+      "instagram": "6ad92fbab71cd0e4248f3e15"
+    },
+    "15": {
+      "youtube": "6ae50d4518914720939b83e7",
+      "tiktok": "6ae50d46406ab8a018839f78",
+      "instagram": "6ae50d47eaa24d6f9a3e3e50"
+    },
+    "16": {
+      "youtube": "6ae50d62fc1ac02b6ee05064",
+      "tiktok": "6ae50d63a1145743496e5393",
+      "instagram": "6ae50d6418914720939b8985"
+    },
+    "17": {
+      "youtube": "6ae50d64b84259308ba17a53",
+      "tiktok": "6ae50d65a1145743496e5419",
+      "instagram": "6ae50d66fc1ac02b6ee05105"
+    },
+    "18": {
+      "youtube": "6ae50d6618914720939b8a08",
+      "tiktok": "6ae50d67406ab8a01883a599",
+      "instagram": "6ae50d68b84259308ba17afd"
+    },
+    "19": {
+      "youtube": "6ae50d88a1145743496e5b4d",
+      "tiktok": "6ae50d88fc1ac02b6ee05582",
+      "instagram": "6ae50d89fc1ac02b6ee055c2"
+    },
+    "20": {
+      "youtube": "6ae50d8918914720939b92f4",
+      "tiktok": "6ae50d8afc1ac02b6ee05674",
+      "instagram": "6ae50d8b406ab8a01883ae5f"
+    },
+    "21": {
+      "youtube": "6ae50d8bb84259308ba18a0a",
+      "tiktok": "6ae50d8c406ab8a01883af0c",
+      "instagram": "6ae50d8d18914720939b9378"
+    },
+    "22": {
+      "youtube": "6ae50d8d406ab8a01883af72",
+      "tiktok": "6ae50d8efc1ac02b6ee05731",
+      "instagram": "6ae50d8ffc1ac02b6ee057db"
+    },
+    "26": {
+      "youtube": "6aec5cfc9d7f1562d761f14c",
+      "tiktok": "6aec5cfc7a8d6fb41a6d5f17",
+      "instagram": "6aec5cfda94d53b8ea7f67ed"
+    },
+    "27": {
+      "youtube": "6aec5cfea94d53b8ea7f683b",
+      "tiktok": "6aec5cfee069fbd430dfa402",
+      "instagram": "6aec5cff7a8d6fb41a6d5fbe"
+    },
+    "23": {
+      "youtube": "6aec5cff3d04d032a6f674fc",
+      "tiktok": "6aec5d009d7f1562d761f2c4",
+      "instagram": "6aec5d019d7f1562d761f302"
+    },
+    "24": {
+      "youtube": "6aec5d023d04d032a6f67725",
+      "tiktok": "6aec5d03e069fbd430dfa5a6",
+      "instagram": "6aec5d03e37b539a4c1cd029"
+    },
+    "25": {
+      "youtube": "6aec5d047a8d6fb41a6d68b2",
+      "tiktok": "6aec5d059d7f1562d761f4b7",
+      "instagram": "6aec5d06e069fbd430dfa6ed"
+    },
+    "45": {
+      "youtube": "6b094a05658222306cfbfc2d",
+      "tiktok": "6b094a05776ce212760214f5",
+      "instagram": "6b094a06049983dcfba5cef2"
+    },
+    "46": {
+      "youtube": "6b094a06e94385a8fd8e81d6",
+      "tiktok": "6b094a07049983dcfba5d017",
+      "instagram": "6b094a08062ed764a8ff0c2a"
+    },
+    "47": {
+      "youtube": "6b094a08049983dcfba5d04d",
+      "tiktok": "6b094a09062ed764a8ff0c99",
+      "instagram": "6b094a09049983dcfba5d083"
+    },
+    "48": {
+      "youtube": "6b094a0a658222306cfc0047",
+      "tiktok": "6b094a0b658222306cfc0080",
+      "instagram": "6b094a0b062ed764a8ff0d40"
+    },
+    "49": {
+      "youtube": "6b094a0c049983dcfba5d0fc",
+      "tiktok": "6b094a0d658222306cfc00e6",
+      "instagram": "6b094a0d658222306cfc011f"
+    }
   },
-  "4": {
-   "youtube": "6ad3bf1c0b0d72757aed6bb8",
-   "tiktok": "6ad3bf1e769b4579348da280",
-   "instagram": "6ad431d90a208cb323494e35"
+  "extras": {
+    "2026-10-19_1200_10": {
+      "youtube": "6ad47ac86d56c60a73ff03b5",
+      "tiktok": "6ad47acb0a208cb323566384",
+      "instagram": "6ad47acd769b457934b20569",
+      "title": "My Real Bitcoin Mining Stats: 114 TH GoMining Dashboard",
+      "due": "2026-10-19T12:00:00+11:00"
+    },
+    "2026-10-27_2200_promo": {
+      "instagram": "6ae037be913aa340c540a1f4",
+      "tiktok": "6ae037c08f5aed9e2e3abd01",
+      "title": "I Built a FREE Bitcoin Mining Website",
+      "due": "2026-10-27T22:00:00+11:00"
+    }
   },
-  "5": {
-   "youtube": "6ad3bf210a208cb32332c97e",
-   "tiktok": "6ad3bf230b0d72757aed6ca7",
-   "instagram": "6ad431db0a208cb323494e6c"
+  "schedule_note": "From 27 Oct 2026 all uploads are 22:00 Sydney. Posts 10-14 re-timed on Buffer (post 10 moved to 14 Nov); posts 15-27 staged, not on Buffer.",
+  "join_guide": {
+    "video": "videos/2026-11-15_2200_join.mp4",
+    "due": "2026-11-15T22:00:00+11:00",
+    "youtube": "6aed4257f3498efda76679fa",
+    "tiktok": "6aed42587b7e47e8f40304a6",
+    "instagram": "6aed4258dbada656beebc51c",
+    "title": "Join GoMining in 30 Seconds: Promo Code WCAZD0T",
+    "note": "Promo code WCAZD0T; Sunday chosen as best weekday on sparse data (5 Nov 2026). Pushes post 28 later."
   },
-  "6": {
-   "youtube": "6ad3bf26938409f1d09aee5f",
-   "tiktok": "6ad3bf28769b4579348da587",
-   "instagram": "6ad431dd769b457934a4a2c0"
+  "29": {
+    "youtube": "6af29723b59b34913a543fee",
+    "tiktok": "6af2972326f9e6aeeae19bdf",
+    "instagram": "6af29724d35dff5701d950a1"
   },
-  "1": {
-   "youtube": "6ad3c01ae272c4918f995d1f",
-   "tiktok": "6ad3c01ce272c4918f995d77"
+  "30": {
+    "youtube": "6af2972426f9e6aeeae19c07",
+    "tiktok": "6af2972505af22d72605212f",
+    "instagram": "6af2972626f9e6aeeae19d05"
   },
-  "7": {
-   "youtube": "6ad3c00c938409f1d09b0d3a",
-   "tiktok": "6ad3c017ae173d6e00cc3a03",
-   "instagram": "6ad431dfe272c4918faffc70"
+  "31": {
+    "youtube": "6af29726223aa16048e92422",
+    "tiktok": "6af2972705af22d72605220d",
+    "instagram": "6af2972826f9e6aeeae19d8e"
   },
-  "8": {
-   "youtube": "6ad92f8e9c05f711d3c23bd8",
-   "tiktok": "6ad92f90b71cd0e4248f38fc",
-   "instagram": "6ad92f929756ed1587c9fdea"
+  "32": {
+    "youtube": "6af2972905af22d72605228e",
+    "tiktok": "6af2972926f9e6aeeae19e0f",
+    "instagram": "6af2972a223aa16048e9255d"
   },
-  "9": {
-   "youtube": "6ad92f959756ed1587c9fe68",
-   "tiktok": "6ad92f9765ffc170d009a6f1",
-   "instagram": "6ad92f9965ffc170d009a722"
+  "28": {
+    "video": "videos/2026-11-15_2200_join.mp4",
+    "due": "2026-11-15T22:00:00+11:00",
+    "youtube": "6aed4257f3498efda76679fa",
+    "tiktok": "6aed42587b7e47e8f40304a6",
+    "instagram": "6aed4258dbada656beebc51c",
+    "title": "Join GoMining in 30 Seconds: Promo Code WCAZD0T",
+    "note": "Promo code WCAZD0T; Sunday chosen as best weekday on sparse data (5 Nov 2026). Pushes post 28 later."
   },
-  "10": {
-   "youtube": "6ad92f9bbc50ae7f72d6e1bb",
-   "tiktok": "6ad92f9d9756ed1587c9ff3f",
-   "instagram": "6ad92f9f9c05f711d3c23d33"
+  "33": {
+    "youtube": "6af35fae1d932748c7e26eda",
+    "tiktok": "6af35faf94964d984f0b2854",
+    "instagram": "6af35fb00649793ed2fef5bf"
   },
-  "11": {
-   "youtube": "6ad92fa2cfacd02600969ec9",
-   "tiktok": "6ad92fa49756ed1587ca0089",
-   "instagram": "6ad92fa69c05f711d3c23e1a"
+  "long_form": {
+    "2026-12-06T20:00:00+11:00": "Long-form: Honeygain vs GoMining vs GPU mining, published separately 2h before the Short. Does not replace any Short."
   },
-  "12": {
-   "youtube": "6ad92fa99756ed1587ca0137",
-   "tiktok": "6ad92fab65ffc170d009a913",
-   "instagram": "6ad92fadb71cd0e4248f3c2f"
+  "34": {
+    "youtube": "6af7fe9978196a0a974578ab",
+    "tiktok": "6af7fe9a78196a0a974578db",
+    "instagram": "6af7fe9a4b28296eb13c18e5"
   },
-  "13": {
-   "youtube": "6ad92fb0b71cd0e4248f3cc9",
-   "tiktok": "6ad92fb1b71cd0e4248f3cf8",
-   "instagram": "6ad92fb3bc50ae7f72d6e5ef"
+  "35": {
+    "youtube": "6af7fe9bbb36d00909f09f1b",
+    "tiktok": "6af7fe9c4b28296eb13c1910",
+    "instagram": "6af7fe9c78196a0a97457927"
   },
-  "14": {
-   "youtube": "6ad92fb6cfacd0260096a0a5",
-   "tiktok": "6ad92fb89756ed1587ca02e5",
-   "instagram": "6ad92fbab71cd0e4248f3e15"
+  "36": {
+    "youtube": "6af9a0d4b9a106584ca78e34",
+    "tiktok": "6af9a0d4b9a106584ca78e89",
+    "instagram": "6af9a0d576c23bf1c779ee0a"
   },
-  "15": {
-   "youtube": "6ae50d4518914720939b83e7",
-   "tiktok": "6ae50d46406ab8a018839f78",
-   "instagram": "6ae50d47eaa24d6f9a3e3e50"
+  "37": {
+    "youtube": "6af9a0d6918fe79d2edf4dad",
+    "tiktok": "6af9a0d6c5b364e0625375a8",
+    "instagram": "6af9a0d7e86a5789a60af715"
   },
-  "16": {
-   "youtube": "6ae50d62fc1ac02b6ee05064",
-   "tiktok": "6ae50d63a1145743496e5393",
-   "instagram": "6ae50d6418914720939b8985"
+  "38": {
+    "youtube": "6af9a0d7b9a106584ca78f6a",
+    "tiktok": "6af9a0d8e86a5789a60af773",
+    "instagram": "6af9a0d8e5a113497ae612ef"
   },
-  "17": {
-   "youtube": "6ae50d64b84259308ba17a53",
-   "tiktok": "6ae50d65a1145743496e5419",
-   "instagram": "6ae50d66fc1ac02b6ee05105"
+  "51": {
+    "youtube": "6b1707d8cc9a540686ef29c4",
+    "tiktok": "6b1707d9ecfdc19052e8a235",
+    "instagram": "6b1707d9b26bdf8b62ea606d"
   },
-  "18": {
-   "youtube": "6ae50d6618914720939b8a08",
-   "tiktok": "6ae50d67406ab8a01883a599",
-   "instagram": "6ae50d68b84259308ba17afd"
+  "52": {
+    "youtube": "6b1707daae38af81a4137452",
+    "tiktok": "6b1707daecfdc19052e8a2d9",
+    "instagram": "6b1707dbbfc51c0582ecbd1c"
   },
-  "19": {
-   "youtube": "6ae50d88a1145743496e5b4d",
-   "tiktok": "6ae50d88fc1ac02b6ee05582",
-   "instagram": "6ae50d89fc1ac02b6ee055c2"
+  "53": {
+    "youtube": "6b1707dc92dfa104904ff48e",
+    "tiktok": "6b1707ddcc9a540686ef2b9e",
+    "instagram": "6b1707ddae38af81a413753c"
   },
-  "20": {
-   "youtube": "6ae50d8918914720939b92f4",
-   "tiktok": "6ae50d8afc1ac02b6ee05674",
-   "instagram": "6ae50d8b406ab8a01883ae5f"
+  "54": {
+    "youtube": "6b1707decc9a540686ef2beb",
+    "tiktok": "6b1707deecfdc19052e8a479",
+    "instagram": "6b1707dfb26bdf8b62ea6323"
   },
-  "21": {
-   "youtube": "6ae50d8bb84259308ba18a0a",
-   "tiktok": "6ae50d8c406ab8a01883af0c",
-   "instagram": "6ae50d8d18914720939b9378"
+  "55": {
+    "youtube": "6b1707e0ae38af81a4137621",
+    "tiktok": "6b1707e0bfc51c0582ecbecc",
+    "instagram": "6b1707e1b26bdf8b62ea640a"
   },
-  "22": {
-   "youtube": "6ae50d8d406ab8a01883af72",
-   "tiktok": "6ae50d8efc1ac02b6ee05731",
-   "instagram": "6ae50d8ffc1ac02b6ee057db"
+  "longform_honeygain_vs_gomining_vs_gpu": {
+    "tiktok": "6b17f630b33605d1190c5176",
+    "instagram": "6b17f630a4ce09588b1ea8e9",
+    "due": "2026-12-10T07:00:00+11:00",
+    "note": "YouTube published manually by the user"
   },
-  "26": {
-   "youtube": "6aec5cfc9d7f1562d761f14c",
-   "tiktok": "6aec5cfc7a8d6fb41a6d5f17",
-   "instagram": "6aec5cfda94d53b8ea7f67ed"
+  "longform_honeygain_vs_gomining_vs_gpu_repost": {
+    "tiktok": "6b1a70a91c984e8abe1866bb",
+    "instagram": "6b1a70ac1c984e8abe18673f",
+    "due": "2026-12-11T07:00:00+11:00",
+    "note": "Blake voice + outro version; user deletes the 3 old posts and uploads YouTube manually"
   },
-  "27": {
-   "youtube": "6aec5cfea94d53b8ea7f683b",
-   "tiktok": "6aec5cfee069fbd430dfa402",
-   "instagram": "6aec5cff7a8d6fb41a6d5fbe"
+  "63": {
+    "youtube": "6b1b1777ca5a90a286cc328c",
+    "tiktok": "6b1b1777ca5a90a286cc328d",
+    "instagram": "6b1b177877b2a2a4c5fda11a"
   },
-  "23": {
-   "youtube": "6aec5cff3d04d032a6f674fc",
-   "tiktok": "6aec5d009d7f1562d761f2c4",
-   "instagram": "6aec5d019d7f1562d761f302"
+  "series_1_setup": {
+    "youtube": "6b1d7787eb81417f371ce2a6",
+    "tiktok": "6b1d7788f30f22d706d814d5",
+    "instagram": "6b1d7789eb81417f371ce426",
+    "due": "2026-12-13T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "24": {
-   "youtube": "6aec5d023d04d032a6f67725",
-   "tiktok": "6aec5d03e069fbd430dfa5a6",
-   "instagram": "6aec5d03e37b539a4c1cd029"
+  "series_2_honeygain": {
+    "youtube": "6b1d778a6424bceeb2291056",
+    "tiktok": "6b1d778bf30f22d706d814d8",
+    "instagram": "6b1d778c669944ad5fe49d03",
+    "due": "2026-12-14T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "25": {
-   "youtube": "6aec5d047a8d6fb41a6d68b2",
-   "tiktok": "6aec5d059d7f1562d761f4b7",
-   "instagram": "6aec5d06e069fbd430dfa6ed"
+  "series_3_gomining_month": {
+    "youtube": "6b1d778de4127730e1708c91",
+    "tiktok": "6b1d778d6424bceeb229105a",
+    "instagram": "6b1d778ef30f22d706d814db",
+    "due": "2026-12-15T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "45": {
-   "youtube": "6b094a05658222306cfbfc2d",
-   "tiktok": "6b094a05776ce212760214f5",
-   "instagram": "6b094a06049983dcfba5cef2"
+  "series_4_gomining_gap": {
+    "youtube": "6b1d778feb81417f371ceac0",
+    "tiktok": "6b1d778ff30f22d706d815df",
+    "instagram": "6b1d7790669944ad5fe49d47",
+    "due": "2026-12-16T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "46": {
-   "youtube": "6b094a06e94385a8fd8e81d6",
-   "tiktok": "6b094a07049983dcfba5d017",
-   "instagram": "6b094a08062ed764a8ff0c2a"
+  "series_5_gpu": {
+    "youtube": "6b1d7791669944ad5fe49d48",
+    "tiktok": "6b1d7792669944ad5fe49d49",
+    "instagram": "6b1d7793eb81417f371ceb6e",
+    "due": "2026-12-17T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "47": {
-   "youtube": "6b094a08049983dcfba5d04d",
-   "tiktok": "6b094a09062ed764a8ff0c99",
-   "instagram": "6b094a09049983dcfba5d083"
+  "series_6_side_by_side": {
+    "youtube": "6b1d7793669944ad5fe49d5e",
+    "tiktok": "6b1d77946424bceeb229154e",
+    "instagram": "6b1d7795669944ad5fe49d5f",
+    "due": "2026-12-18T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "48": {
-   "youtube": "6b094a0a658222306cfc0047",
-   "tiktok": "6b094a0b658222306cfc0080",
-   "instagram": "6b094a0b062ed764a8ff0d40"
+  "series_7_takeaway": {
+    "youtube": "6b1d7796bc9ba00e327807f0",
+    "tiktok": "6b1d77966424bceeb2291557",
+    "instagram": "6b1d7797f30f22d706d8179c",
+    "due": "2026-12-19T22:00:00+11:00",
+    "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
   },
-  "49": {
-   "youtube": "6b094a0c049983dcfba5d0fc",
-   "tiktok": "6b094a0d658222306cfc00e6",
-   "instagram": "6b094a0d658222306cfc011f"
+  "ai_miner_first": {
+    "youtube": "6b220bdc15fab30c3c53d4bc",
+    "tiktok": "6b220bdd39263067903d41e2",
+    "instagram": "6b220bdd15fab30c3c53d4bf",
+    "due": "2026-12-21T22:00:00+11:00",
+    "note": "AI miner screen-recording Short, took the 21 Dec slot; #64 (2026-12-21_2200_64.mp4) not scheduled"
   }
- },
- "extras": {
-  "2026-10-19_1200_10": {
-   "youtube": "6ad47ac86d56c60a73ff03b5",
-   "tiktok": "6ad47acb0a208cb323566384",
-   "instagram": "6ad47acd769b457934b20569",
-   "title": "My Real Bitcoin Mining Stats: 114 TH GoMining Dashboard",
-   "due": "2026-10-19T12:00:00+11:00"
-  },
-  "2026-10-27_2200_promo": {
-   "instagram": "6ae037be913aa340c540a1f4",
-   "tiktok": "6ae037c08f5aed9e2e3abd01",
-   "title": "I Built a FREE Bitcoin Mining Website",
-   "due": "2026-10-27T22:00:00+11:00"
-  }
- },
- "schedule_note": "From 27 Oct 2026 all uploads are 22:00 Sydney. Posts 10-14 re-timed on Buffer (post 10 moved to 14 Nov); posts 15-27 staged, not on Buffer.",
- "join_guide": {
-  "video": "videos/2026-11-15_2200_join.mp4",
-  "due": "2026-11-15T22:00:00+11:00",
-  "youtube": "6aed4257f3498efda76679fa",
-  "tiktok": "6aed42587b7e47e8f40304a6",
-  "instagram": "6aed4258dbada656beebc51c",
-  "title": "Join GoMining in 30 Seconds: Promo Code WCAZD0T",
-  "note": "Promo code WCAZD0T; Sunday chosen as best weekday on sparse data (5 Nov 2026). Pushes post 28 later."
- },
- "29": {
-  "youtube": "6af29723b59b34913a543fee",
-  "tiktok": "6af2972326f9e6aeeae19bdf",
-  "instagram": "6af29724d35dff5701d950a1"
- },
- "30": {
-  "youtube": "6af2972426f9e6aeeae19c07",
-  "tiktok": "6af2972505af22d72605212f",
-  "instagram": "6af2972626f9e6aeeae19d05"
- },
- "31": {
-  "youtube": "6af29726223aa16048e92422",
-  "tiktok": "6af2972705af22d72605220d",
-  "instagram": "6af2972826f9e6aeeae19d8e"
- },
- "32": {
-  "youtube": "6af2972905af22d72605228e",
-  "tiktok": "6af2972926f9e6aeeae19e0f",
-  "instagram": "6af2972a223aa16048e9255d"
- },
- "28": {
-  "video": "videos/2026-11-15_2200_join.mp4",
-  "due": "2026-11-15T22:00:00+11:00",
-  "youtube": "6aed4257f3498efda76679fa",
-  "tiktok": "6aed42587b7e47e8f40304a6",
-  "instagram": "6aed4258dbada656beebc51c",
-  "title": "Join GoMining in 30 Seconds: Promo Code WCAZD0T",
-  "note": "Promo code WCAZD0T; Sunday chosen as best weekday on sparse data (5 Nov 2026). Pushes post 28 later."
- },
- "33": {
-  "youtube": "6af35fae1d932748c7e26eda",
-  "tiktok": "6af35faf94964d984f0b2854",
-  "instagram": "6af35fb00649793ed2fef5bf"
- },
- "long_form": {
-  "2026-12-06T20:00:00+11:00": "Long-form: Honeygain vs GoMining vs GPU mining, published separately 2h before the Short. Does not replace any Short."
- },
- "34": {
-  "youtube": "6af7fe9978196a0a974578ab",
-  "tiktok": "6af7fe9a78196a0a974578db",
-  "instagram": "6af7fe9a4b28296eb13c18e5"
- },
- "35": {
-  "youtube": "6af7fe9bbb36d00909f09f1b",
-  "tiktok": "6af7fe9c4b28296eb13c1910",
-  "instagram": "6af7fe9c78196a0a97457927"
- },
- "36": {
-  "youtube": "6af9a0d4b9a106584ca78e34",
-  "tiktok": "6af9a0d4b9a106584ca78e89",
-  "instagram": "6af9a0d576c23bf1c779ee0a"
- },
- "37": {
-  "youtube": "6af9a0d6918fe79d2edf4dad",
-  "tiktok": "6af9a0d6c5b364e0625375a8",
-  "instagram": "6af9a0d7e86a5789a60af715"
- },
- "38": {
-  "youtube": "6af9a0d7b9a106584ca78f6a",
-  "tiktok": "6af9a0d8e86a5789a60af773",
-  "instagram": "6af9a0d8e5a113497ae612ef"
- },
- "51": {
-  "youtube": "6b1707d8cc9a540686ef29c4",
-  "tiktok": "6b1707d9ecfdc19052e8a235",
-  "instagram": "6b1707d9b26bdf8b62ea606d"
- },
- "52": {
-  "youtube": "6b1707daae38af81a4137452",
-  "tiktok": "6b1707daecfdc19052e8a2d9",
-  "instagram": "6b1707dbbfc51c0582ecbd1c"
- },
- "53": {
-  "youtube": "6b1707dc92dfa104904ff48e",
-  "tiktok": "6b1707ddcc9a540686ef2b9e",
-  "instagram": "6b1707ddae38af81a413753c"
- },
- "54": {
-  "youtube": "6b1707decc9a540686ef2beb",
-  "tiktok": "6b1707deecfdc19052e8a479",
-  "instagram": "6b1707dfb26bdf8b62ea6323"
- },
- "55": {
-  "youtube": "6b1707e0ae38af81a4137621",
-  "tiktok": "6b1707e0bfc51c0582ecbecc",
-  "instagram": "6b1707e1b26bdf8b62ea640a"
- },
- "longform_honeygain_vs_gomining_vs_gpu": {
-  "tiktok": "6b17f630b33605d1190c5176",
-  "instagram": "6b17f630a4ce09588b1ea8e9",
-  "due": "2026-12-10T07:00:00+11:00",
-  "note": "YouTube published manually by the user"
- },
- "longform_honeygain_vs_gomining_vs_gpu_repost": {
-  "tiktok": "6b1a70a91c984e8abe1866bb",
-  "instagram": "6b1a70ac1c984e8abe18673f",
-  "due": "2026-12-11T07:00:00+11:00",
-  "note": "Blake voice + outro version; user deletes the 3 old posts and uploads YouTube manually"
- },
- "63": {
-  "youtube": "6b1b1777ca5a90a286cc328c",
-  "tiktok": "6b1b1777ca5a90a286cc328d",
-  "instagram": "6b1b177877b2a2a4c5fda11a"
- },
- "series_1_setup": {
-  "youtube": "6b1d7787eb81417f371ce2a6",
-  "tiktok": "6b1d7788f30f22d706d814d5",
-  "instagram": "6b1d7789eb81417f371ce426",
-  "due": "2026-12-13T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- },
- "series_2_honeygain": {
-  "youtube": "6b1d778a6424bceeb2291056",
-  "tiktok": "6b1d778bf30f22d706d814d8",
-  "instagram": "6b1d778c669944ad5fe49d03",
-  "due": "2026-12-14T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- },
- "series_3_gomining_month": {
-  "youtube": "6b1d778de4127730e1708c91",
-  "tiktok": "6b1d778d6424bceeb229105a",
-  "instagram": "6b1d778ef30f22d706d814db",
-  "due": "2026-12-15T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- },
- "series_4_gomining_gap": {
-  "youtube": "6b1d778feb81417f371ceac0",
-  "tiktok": "6b1d778ff30f22d706d815df",
-  "instagram": "6b1d7790669944ad5fe49d47",
-  "due": "2026-12-16T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- },
- "series_5_gpu": {
-  "youtube": "6b1d7791669944ad5fe49d48",
-  "tiktok": "6b1d7792669944ad5fe49d49",
-  "instagram": "6b1d7793eb81417f371ceb6e",
-  "due": "2026-12-17T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- },
- "series_6_side_by_side": {
-  "youtube": "6b1d7793669944ad5fe49d5e",
-  "tiktok": "6b1d77946424bceeb229154e",
-  "instagram": "6b1d7795669944ad5fe49d5f",
-  "due": "2026-12-18T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- },
- "series_7_takeaway": {
-  "youtube": "6b1d7796bc9ba00e327807f0",
-  "tiktok": "6b1d77966424bceeb2291557",
-  "instagram": "6b1d7797f30f22d706d8179c",
-  "due": "2026-12-19T22:00:00+11:00",
-  "note": "user-supplied vidIQ clips; replaced posts 56-62 (see buffer_posts_replaced_2026-12-13.json)"
- }
 }
