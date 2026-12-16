@@ -351,5 +351,33 @@
     "instagram": "6b220bdd15fab30c3c53d4bf",
     "due": "2026-12-21T22:00:00+11:00",
     "note": "AI miner screen-recording Short, took the 21 Dec slot; #64 (2026-12-21_2200_64.mp4) not scheduled"
+  },
+  "64": {
+    "youtube": "6b220c6f39263067903d5ff9",
+    "tiktok": "6b220c705737ad8644646ff8",
+    "instagram": "6b220c7011a78920f8641072",
+    "due": "2026-12-22T22:00:00+11:00",
+    "note": "scheduled 16 Dec 2026; #65 moved to 25 Dec (holiday theme), order 64,66,67,65"
+  },
+  "66": {
+    "youtube": "6b220c715737ad8644646ffb",
+    "tiktok": "6b220c7111a78920f8641074",
+    "instagram": "6b220c7211a78920f8641076",
+    "due": "2026-12-23T22:00:00+11:00",
+    "note": "scheduled 16 Dec 2026; #65 moved to 25 Dec (holiday theme), order 64,66,67,65"
+  },
+  "67": {
+    "youtube": "6b220c7215fab30c3c53f62c",
+    "tiktok": "6b220c7315fab30c3c53f650",
+    "instagram": "6b220c74ff6a69206469d2fe",
+    "due": "2026-12-24T22:00:00+11:00",
+    "note": "scheduled 16 Dec 2026; #65 moved to 25 Dec (holiday theme), order 64,66,67,65"
+  },
+  "65": {
+    "youtube": "6b220c74ff6a69206469d2ff",
+    "tiktok": "6b220c753bd148c2c9a82d93",
+    "instagram": "6b220c753bd148c2c9a82d94",
+    "due": "2026-12-25T22:00:00+11:00",
+    "note": "scheduled 16 Dec 2026; #65 moved to 25 Dec (holiday theme), order 64,66,67,65"
   }
 }
