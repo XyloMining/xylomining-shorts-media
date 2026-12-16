@@ -56,12 +56,29 @@ subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "
 groups = [word_groups(s, tm["speech"], clauses=tm.get("clauses")) for s, tm in zip(SCENES, timing)]
 bg = make_bg(W, H)
 tag = font(40, ff)
-head = font(64, ff)
+big = font(170, ff)
+sub = font(54, ff)
 out = OUT / "video.mp4"
+# title plate on its own transparent clip so it sits ABOVE the phone recording
+from PIL import Image
+ov = OUT / "title.mov"
+op = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", "30", "-i", "-",
+                       "-c:v", "qtrle", "-pix_fmt", "argb", str(ov)], stdin=subprocess.PIPE)
+for n in range(int(2.4 * 30)):
+    t = n / 30
+    fade = 1.0 if t < 2.0 else max(0.0, (2.4 - t) / 0.4)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(lay)
+    dd.rounded_rectangle([90, 520, W - 90, 980], 48, fill=(8, 8, 20, int(235 * fade)))
+    dd.text((W // 2, 640), "MY FIRST", font=big, fill=(255, 255, 255, int(255 * fade)), anchor="mm")
+    dd.text((W // 2, 790), "AI MINER", font=big, fill=accent + (int(255 * fade),), anchor="mm")
+    dd.text((W // 2, 920), "GOMINING, STEP BY STEP", font=sub, fill=(255, 255, 255, int(230 * fade)), anchor="mm")
+    op.stdin.write(lay.tobytes())
+op.stdin.close(); op.wait()
 PX, PY = (W - PW) // 2, 150
 cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-       "-i", str(phone), "-i", str(wav),
-       "-filter_complex", f"[0:v][1:v]overlay={PX}:{PY}:shortest=1[v]", "-map", "[v]", "-map", "2:a",
+       "-i", str(phone), "-i", str(wav), "-i", str(ov),
+       "-filter_complex", f"[0:v][1:v]overlay={PX}:{PY}:shortest=1[a];[a][3:v]overlay=0:0:eof_action=pass[v]", "-map", "[v]", "-map", "2:a",
        "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30",
        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)]
 proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
