@@ -59,6 +59,28 @@
    ]
   },
   {
+   "name": "Choosing the deal",
+   "scenes": [
+    {
+     "text": "The deals on offer",
+     "visual": {
+      "type": "image",
+      "path": "longform/shots/ai_miner_deals_2026-12-23.jpg"
+     },
+     "narration": "Why the thirty day deal? This is the deals screen from my app on the twenty third of December. For a one teraflop miner, the app lists NEAR AI for thirty days, ninety days, a hundred and eighty days, a year and three years, plus a GCORE deal. Every deal pays in USDC, and the app labels each one with an up to ROI figure, and says plainly that ROI and earnings depend on the deal and are not guaranteed."
+    },
+    {
+     "text": "Highest ROI shown: 30 days",
+     "visual": {
+      "type": "stat",
+      "value": "Up to 36.8% ROI",
+      "caption": "NEAR AI, 30 days: app label, not a promise"
+     },
+     "narration": "At the time of recording, the highest ROI the app showed was NEAR AI on the thirty day term, labelled up to thirty six point eight percent, paying two point six seven cents a day. The longer the term, the lower the payout. Ninety days pays two point five six cents a day, and the three year deals pay two cents or a little over. So the shortest term pays the most per day, which is why I chose it. I have not confirmed how the app works out that ROI figure or over what period, so treat it as the app's label and not a result. My own maths on thirty days of payouts is about three percent of what I paid."
+    }
+   ]
+  },
+  {
    "name": "The payouts",
    "scenes": [
     {
