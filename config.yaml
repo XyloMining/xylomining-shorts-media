@@ -121,7 +121,7 @@ content_rules:
   allow_dollar_figures: false   # blocks invented prices/earnings; flip only for sourced figures
 
 # Optional: facts about YOUR real results that the generator may use (leave empty if none).
-personal_results: "User-supplied dashboard snapshot, 18 Oct 2026: GoMining miner 114.45 TH at 14.92 W/TH with an 18.72% discount; dashboard showed $4.30 yesterday, $77.53 this month, $821.66 this year, $888.99 all time. Only use with a not-typical, not-a-promise disclaimer. AI miner (user, 23 Dec 2026): 1 TF NEAR AI miner paid $23.99 on 16 Dec; payout 0.02667 USDC (about $0.026) a day for 8 days, total 0.21336 USDC; flat for the 30-day contract per the user; service about $0.002 and electricity under $0.001 per payout; 30 days at the flat rate would be about 0.80 USDC."
+personal_results: "User-supplied dashboard snapshot, 18 Oct 2026: GoMining miner 114.45 TH at 14.92 W/TH with an 18.72% discount; dashboard showed $4.30 yesterday, $77.53 this month, $821.66 this year, $888.99 all time. Only use with a not-typical, not-a-promise disclaimer. AI miner (user, 23 Dec 2026): 1 TF NEAR AI miner paid $23.99 on 16 Dec; payout 0.02667 USDC (about $0.026) a day for 8 days, total 0.21336 USDC; flat for the 30-day contract per the user; service about $0.002 and electricity under $0.001 per payout; 30 days at the flat rate would be about 0.80 USDC. App deals screen for a 1 TF AI miner (23 Dec 2026): NEAR AI 30 days up to 36.8% ROI at $0.0267/day (highest listed); 90 days 35.1% $0.0256; 180 days 33.5% $0.0245; 1 year 31.9% $0.0235; GCORE 3 years 27% $0.0203; NEAR AI 3 years 26.6% $0.02. App says ROI and earnings are not guaranteed."
 
 # Phrases the validator rejects in any generated text (case-insensitive substring match).
 banned_phrases:
