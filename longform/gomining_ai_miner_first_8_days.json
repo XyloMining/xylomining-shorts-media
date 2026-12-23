@@ -51,10 +51,10 @@
      "text": "What it cost me",
      "visual": {
       "type": "stat",
-      "value": "{{COST}}",
+      "value": "$23.99",
       "caption": "what I paid for the miner"
      },
-     "narration": "{{COST_NARRATION}}"
+     "narration": "The miner cost me 23 dollars and 99 cents, paid in USD from my USDC balance. Keep that number in mind, because everything else in this video is small next to it."
     }
    ]
   },
@@ -92,7 +92,7 @@
       "value": "0.21336 USDC",
       "caption": "total over 8 days"
      },
-     "narration": "Add the eight together and it comes to zero point two one three three six USDC. That is about twenty one cents in total, using the app's own figures."
+     "narration": "Add the eight together and it comes to zero point two one three three six USDC. That is about twenty one cents in total, using the app's own figures. Eight days in, that is under one percent of what I paid."
     }
    ]
   },
@@ -127,11 +127,11 @@
    "name": "What surprised me",
    "scenes": [
     {
-     "text": "The payout never moved",
+     "text": "The payout is locked in",
      "visual": {
       "type": "none"
      },
-     "narration": "The thing that surprised me most is that the payout did not move at all. My Bitcoin miner's daily reward changes from day to day in my experience. This one was identical eight days running. I have not confirmed why, so I am not going to guess at it."
+     "narration": "The thing that surprised me most is that the payout did not move at all. My Bitcoin miner's daily reward changes from day to day in my experience. This one was identical eight days running. From what I can tell, the rate is locked in for the length of the contract, so it is a flat daily amount."
     },
     {
      "text": "Maintenance discount",
@@ -148,16 +148,17 @@
    "name": "What I still do not know",
    "scenes": [
     {
-     "text": "The open questions",
+     "text": "The honest maths",
      "visual": {
       "type": "bullets",
       "items": [
-       "Does it cover what I paid?",
-       "What happens after 13 Jan?",
-       "Will payouts stay flat?"
+       "Flat: 0.02667 USDC a day",
+       "30 days: about 80 cents",
+       "I paid $23.99",
+       "Payouts are a small slice"
       ]
      },
-     "narration": "So here is what I do not know yet. Whether the payouts will end up covering what I paid for the miner. Whether the payouts stay this flat for the rest of the deal, which finishes on the thirteenth of January. And whether I would renew it. I will not call any of that until the deal is done."
+     "narration": "So here is the honest maths. If the rate stays flat to the end of the thirty day deal, which finishes on the thirteenth of January, the payouts add up to about eighty cents. That is a little over three percent of the 23 dollars and 99 cents I paid. I am not going to dress that up. {{RENEW_REASON}} I plan to renew for another thirty days when this one rolls over, and I will show you how the second deal goes."
     },
     {
      "text": "Not advice",
@@ -177,10 +178,10 @@
       "type": "bullets",
       "items": [
        "Would you try an AI miner?",
-       "Want the full 30 days?"
+       "Follow the renewal?"
       ]
      },
-     "narration": "I will follow this miner to the end of the deal and show you the full picture. Would you try an AI miner, or would you rather wait for more data? Tell me in the comments."
+     "narration": "I will keep tracking this miner through the renewal and show you the numbers either way. Would you try an AI miner, or would you rather wait for more data? Tell me in the comments."
     }
    ]
   }
