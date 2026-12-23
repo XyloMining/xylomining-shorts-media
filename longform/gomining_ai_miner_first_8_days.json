@@ -129,10 +129,10 @@
        "Electricity: 0.001 GOMINING",
        "Service: 0.007 GOMINING",
        "Charged per payout",
-       "Shown in GOMINING tokens"
+       "Taken from my GOMINING balance"
       ]
      },
-     "narration": "Each payout screen also lists two costs. Electricity is point zero zero one GOMINING, and service is point zero zero seven GOMINING, and both are shown in GOMINING tokens rather than USDC. The app prices the service fee at about two tenths of a cent a day, and the electricity at under a tenth of a cent. Over eight days, that is a little under two and a half cents all up."
+     "narration": "Each payout screen also lists two costs. Electricity is point zero zero one GOMINING, and service is point zero zero seven GOMINING, and both are charged from my GOMINING balance, not taken out of the USDC payout. The app prices the service fee at about two tenths of a cent a day, and the electricity at under a tenth of a cent. Over eight days, that is a little under two and a half cents all up."
     },
     {
      "text": "Rough net",
