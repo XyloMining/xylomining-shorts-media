@@ -180,7 +180,7 @@
        "Payouts are a small slice"
       ]
      },
-     "narration": "So here is the honest maths. If the rate stays flat to the end of the thirty day deal, which finishes on the thirteenth of January, the payouts add up to about eighty cents. That is a little over three percent of the 23 dollars and 99 cents I paid. I am not going to dress that up. There is a second part to my plan. I take the payout in USDC, and my USDC sits in Simple Earn, which pays its yield in Bitcoin. At my Gold two VIP level the coefficient is one point one eight, and the rate in my app is {{SIMPLE_EARN_APR}} a year. That rate is variable, it is not guaranteed, and I will keep an eye on it. I plan to keep renewing thirty day deals for as long as they are the best return I can find, and I will show you how the next one goes."
+     "narration": "So here is the honest maths. If the rate stays flat to the end of the thirty day deal, which finishes on the thirteenth of January, the payouts add up to about eighty cents. That is a little over three percent of the 23 dollars and 99 cents I paid. I am not going to dress that up. There is a second part to my plan. I take the payout in USDC, and my USDC sits in Simple Earn, which pays its yield in Bitcoin. At my Gold two VIP level, the base rate of eight point six nine percent is multiplied by one point one eight, which the app shows as ten point two five percent a year. That rate is variable, it is not guaranteed, and I will keep an eye on it. I plan to keep renewing thirty day deals for as long as they are the best return I can find, and I will show you how the next one goes."
     },
     {
      "text": "Not advice",
