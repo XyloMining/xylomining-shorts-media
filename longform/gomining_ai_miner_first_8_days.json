@@ -1,0 +1,193 @@
+{
+ "slug": "gomining-ai-miner-first-8-days",
+ "title": "GoMining AI Miner: My First 8 Days of Real Payouts",
+ "thumbnail": {
+  "line1": "8 DAYS OF PAYOUTS",
+  "line2": "GoMining AI miner"
+ },
+ "intro": "I made my first GoMining AI miner and tracked every payout for 8 days. These are my own numbers from my own app: not typical, not a promise, and results can be lower. Educational only, not financial advice. Referral link: I may earn a benefit if you sign up. Mining has costs and risks.",
+ "tags": [
+  "gomining ai miner",
+  "gomining ai miners",
+  "ai mining",
+  "near ai",
+  "gomining review",
+  "usdc payouts",
+  "digital miner",
+  "crypto mining",
+  "gomining maintenance"
+ ],
+ "sources": [],
+ "chapters": [
+  {
+   "name": "Introduction",
+   "scenes": [
+    {
+     "text": "My first AI miner: 8 days in",
+     "visual": {
+      "type": "none"
+     },
+     "narration": "I made my first GoMining AI miner, and after eight days I have eight payouts to show you. These are my own numbers from my own app. They are not typical, they are not a promise, and they can be lower. Here is what it paid, what it cost, and what I still do not know."
+    }
+   ]
+  },
+  {
+   "name": "The setup",
+   "scenes": [
+    {
+     "text": "What I set up",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "AI miner: 1 teraflop",
+       "NEAR AI, 30-day deal",
+       "Rewards paid in USDC",
+       "Started 16 Dec 2026"
+      ]
+     },
+     "narration": "First, the setup. This is an AI miner, so its power is measured in teraflops, not terahash like my Bitcoin miner. Mine is one teraflop, running on a thirty day deal with NEAR AI, and the rewards are paid in USDC, a dollar stablecoin. I bought it on the sixteenth of December, paying from my USDC balance."
+    },
+    {
+     "text": "What it cost me",
+     "visual": {
+      "type": "stat",
+      "value": "{{COST}}",
+      "caption": "what I paid for the miner"
+     },
+     "narration": "{{COST_NARRATION}}"
+    }
+   ]
+  },
+  {
+   "name": "The payouts",
+   "scenes": [
+    {
+     "text": "Day 1: 16 Dec",
+     "visual": {
+      "type": "image",
+      "path": "longform/shots/ai_miner_2026-12-16.jpg"
+     },
+     "narration": "Here is the first payout, on the sixteenth. Zero point zero two six six seven USDC, which the app shows as about two and a half cents."
+    },
+    {
+     "text": "Day 4: 19 Dec",
+     "visual": {
+      "type": "image",
+      "path": "longform/shots/ai_miner_2026-12-19.jpg"
+     },
+     "narration": "Day four, the nineteenth. Same amount, to the last digit."
+    },
+    {
+     "text": "Day 8: 23 Dec",
+     "visual": {
+      "type": "image",
+      "path": "longform/shots/ai_miner_2026-12-23.jpg"
+     },
+     "narration": "And day eight, the twenty third. Same again. All eight payouts I checked are exactly zero point zero two six six seven USDC."
+    },
+    {
+     "text": "8 payouts, 8 days",
+     "visual": {
+      "type": "stat",
+      "value": "0.21336 USDC",
+      "caption": "total over 8 days"
+     },
+     "narration": "Add the eight together and it comes to zero point two one three three six USDC. That is about twenty one cents in total, using the app's own figures."
+    }
+   ]
+  },
+  {
+   "name": "The costs",
+   "scenes": [
+    {
+     "text": "What came off",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "Electricity: 0.001 GOMINING",
+       "Service: 0.007 GOMINING",
+       "Charged per payout",
+       "Shown in GOMINING tokens"
+      ]
+     },
+     "narration": "Each payout screen also lists two costs. Electricity is point zero zero one GOMINING, and service is point zero zero seven GOMINING, and both are shown in GOMINING tokens rather than USDC. The app prices the service fee at about two tenths of a cent a day, and the electricity at under a tenth of a cent. Over eight days, that is a little under two and a half cents all up."
+    },
+    {
+     "text": "Rough net",
+     "visual": {
+      "type": "stat",
+      "value": "~19 cents",
+      "caption": "after app-listed costs, 8 days"
+     },
+     "narration": "So after the costs the app lists, my eight days come to roughly nineteen cents. That is a rough figure, because the app rounds its dollar values, and it does not include what I paid for the miner itself."
+    }
+   ]
+  },
+  {
+   "name": "What surprised me",
+   "scenes": [
+    {
+     "text": "The payout never moved",
+     "visual": {
+      "type": "none"
+     },
+     "narration": "The thing that surprised me most is that the payout did not move at all. My Bitcoin miner's daily reward changes from day to day in my experience. This one was identical eight days running. I have not confirmed why, so I am not going to guess at it."
+    },
+    {
+     "text": "Maintenance discount",
+     "visual": {
+      "type": "stat",
+      "value": "15.74% - 16.04%",
+      "caption": "maintenance discount shown"
+     },
+     "narration": "The other number that did move was the maintenance discount on each payout screen. It sat at sixteen point oh four percent on most days, dipped to fifteen point seven four on the twentieth, and was sixteen point oh one on the twenty third. I have not worked out what drives that either."
+    }
+   ]
+  },
+  {
+   "name": "What I still do not know",
+   "scenes": [
+    {
+     "text": "The open questions",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "Does it cover what I paid?",
+       "What happens after 13 Jan?",
+       "Will payouts stay flat?"
+      ]
+     },
+     "narration": "So here is what I do not know yet. Whether the payouts will end up covering what I paid for the miner. Whether the payouts stay this flat for the rest of the deal, which finishes on the thirteenth of January. And whether I would renew it. I will not call any of that until the deal is done."
+    },
+    {
+     "text": "Not advice",
+     "visual": {
+      "type": "none"
+     },
+     "narration": "This is my experience with one small miner, over eight days, and nothing here is financial advice. Mining and AI miners have costs and risks, and your results can be lower than mine. If you want to try GoMining, my referral link is in the description, and I may earn a benefit if you sign up."
+    }
+   ]
+  },
+  {
+   "name": "Closing",
+   "scenes": [
+    {
+     "text": "Your turn",
+     "visual": {
+      "type": "bullets",
+      "items": [
+       "Would you try an AI miner?",
+       "Want the full 30 days?"
+      ]
+     },
+     "narration": "I will follow this miner to the end of the deal and show you the full picture. Would you try an AI miner, or would you rather wait for more data? Tell me in the comments."
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#GoMining",
+  "#AIMiner",
+  "#CryptoMining"
+ ]
+}
