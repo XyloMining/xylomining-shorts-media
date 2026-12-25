@@ -92,14 +92,6 @@
      "narration": "Here is the first payout, on the sixteenth. Zero point zero two six six seven USDC, which the app shows as about two and a half cents."
     },
     {
-     "text": "Day 4: 19 Dec",
-     "visual": {
-      "type": "image",
-      "path": "longform/shots/ai_miner_2026-12-19.jpg"
-     },
-     "narration": "Day four, the nineteenth. Same amount, to the last digit."
-    },
-    {
      "text": "Day 8: 23 Dec",
      "visual": {
       "type": "image",
@@ -153,7 +145,7 @@
      "visual": {
       "type": "none"
      },
-     "narration": "The thing that surprised me most is that the payout did not move at all. My Bitcoin miner's daily reward changes from day to day in my experience. This one was identical eight days running. From what I can tell, the rate is locked in for the length of the contract, so it is a flat daily amount."
+     "narration": "The thing that surprised me most is that the payout did not move at all. My Bitcoin miner's daily reward changes from day to day in my experience. This one was identical eight days running. The reason is in the contract: the rate is set by NEAR AI and fixed for the term. There is one catch. Only compute that is actually delivered gets paid, so a day when the GPU is down or unreachable would pay nothing."
     },
     {
      "text": "Maintenance discount",
@@ -162,7 +154,7 @@
       "value": "15.74% - 16.04%",
       "caption": "maintenance discount shown"
      },
-     "narration": "The other number that did move was the maintenance discount on each payout screen. It sat at sixteen point oh four percent on most days, dipped to fifteen point seven four on the twentieth, and was sixteen point oh one on the twenty third. I have not worked out what drives that either."
+     "narration": "The other number that did move was the maintenance discount on each payout screen. It sat at sixteen point oh four percent on most days, dipped to fifteen point seven four on the twentieth, and was sixteen point oh one on the twenty third. The contract explains it: the maintenance fee has a fixed base rate for the term, and I am charged that base minus whatever discount I have on the charge date."
     }
    ]
   },
