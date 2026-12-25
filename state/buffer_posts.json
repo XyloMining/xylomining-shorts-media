@@ -393,5 +393,57 @@
     "instagram": "6b2511b774a0f3f4de1dc2cb",
     "due": "2026-12-27T22:00:00+11:00",
     "note": "scheduled 18 Dec 2026; file 2026-12-26_2200_69.mp4"
+  },
+  "70": {
+    "youtube": "6b2e55ce9150bd720a380a80",
+    "tiktok": "6b2e55cf20526577bb518218",
+    "instagram": "6b2e55cf1444d0e1aa447b7e",
+    "due": "2026-12-28T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026"
+  },
+  "71": {
+    "youtube": "6b2e55d03b7750b7ea86a87d",
+    "tiktok": "6b2e55d1b153ef714d236c28",
+    "instagram": "6b2e55d120526577bb51832b",
+    "due": "2026-12-29T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026"
+  },
+  "72": {
+    "youtube": "6b2e55d22b0a871074c9ae87",
+    "tiktok": "6b2e55d26a8dfd2bf7bfa8df",
+    "instagram": "6b2e55d31190b2fe849018d8",
+    "due": "2026-12-30T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026"
+  },
+  "73": {
+    "youtube": "6b2e55d42b0a871074c9ae8b",
+    "tiktok": "6b2e55d41190b2fe84901b44",
+    "instagram": "6b2e55d51190b2fe84901b46",
+    "due": "2026-12-31T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026"
+  },
+  "74": {
+    "tiktok": "6b2e55eab153ef714d23735c",
+    "instagram": "6b2e55eb9150bd720a381295",
+    "due": "2027-01-01T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026; TikTok/IG only (no YouTube from 1 Jan)"
+  },
+  "75": {
+    "tiktok": "6b2e55eb6a8dfd2bf7bfb3c2",
+    "instagram": "6b2e55ec6a8dfd2bf7bfb3c3",
+    "due": "2027-01-02T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026; TikTok/IG only"
+  },
+  "77": {
+    "tiktok": "6b2e55ed20526577bb519507",
+    "instagram": "6b2e55ed20526577bb519514",
+    "due": "2027-01-03T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026; TikTok/IG only; swapped ahead of 76 so Genesis Block lands on 3 Jan"
+  },
+  "76": {
+    "tiktok": "6b2e55eeb153ef714d237368",
+    "instagram": "6b2e55ee1444d0e1aa4482a7",
+    "due": "2027-01-04T22:00:00+11:00",
+    "note": "scheduled 25 Dec 2026; TikTok/IG only"
   }
 }
